@@ -1,0 +1,8 @@
+name: 💡 Ideia
+description: Algo que gostavas de ver no ECLIPSE / A suggestion
+labels: [enhancement]
+body:
+  - type: textarea
+    id: ideia
+    attributes: {label: Qual é a ideia?}
+    validations: {required: true}

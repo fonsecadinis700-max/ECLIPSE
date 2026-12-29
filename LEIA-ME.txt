@@ -1,0 +1,33 @@
+ECLIPSE 1.9.0
+https://github.com/fonsecadinis700-max/ECLIPSE
+
+1. Escolhe o ficheiro certo:
+   - x86_64: PC normal (Intel/AMD)
+   - aarch64: PC ARM64
+2. Botão direito no ficheiro > Propriedades > permitir executar como programa.
+   (ou: chmod +x ECLIPSE-*.AppImage)
+3. Abre com duplo clique. Na primeira vez crias a tua conta.
+   Se aparecer "nenhuma aplicação para abrir", o teu gestor de ficheiros não
+   suporta AppImage. Abre um terminal na pasta do ficheiro e corre uma vez:
+       chmod +x ECLIPSE-*.AppImage
+       ./ECLIPSE-x86_64.AppImage      (ou -aarch64 em ARM64)
+   Podes fechar logo o terminal: o ECLIPSE fica aberto.
+4. A partir daí abre-o pelo menu de aplicações, como qualquer programa.
+   Se mudares o ficheiro de pasta, repete o passo 3.
+
+Atualizar: o ECLIPSE avisa quando há uma versão nova e instala-a sozinho.
+A conta, os jogos e o tempo de jogo ficam como estão. Quem vem da 1.8 abre
+este ficheiro uma vez; a conta continua lá.
+
+Jogos da Steam: a Steam tem de estar instalada e com sessão iniciada.
+RetroArch: serve o da tua distribuição, do Flatpak ou da Steam.
+
+F11 sai do ecrã inteiro. O botão de energia fecha o launcher (não mexe no PC).
+O menu de pausa por cima dos jogos e a animação de fechar precisam do Quickshell;
+sem ele, a pausa abre numa janela simples.
+
+Apagar tudo: remove o AppImage e, em ~/.local/share, a pasta eclipse-appimage,
+applications/eclipse-appimage.desktop e icons/hicolor/scalable/apps/eclipse-appimage.svg
+
+Problemas: Definições > Reportar um problema. Diz também: distribuição, ambiente (GNOME, KDE, Hyprland...),
+resolução e Hz do ecrã, e o que estavas a fazer.
