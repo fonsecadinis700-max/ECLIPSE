@@ -8,7 +8,7 @@
 - **Início vivo**: fundo animado que acompanha o jogo, música ambiente e a fila "Continuar a jogar".
 - **7 temas**, a tua própria cor e o teu fundo.
 - **Capas automáticas** para jogos de consola.
-- **Centro de controlo** no botão PS: som, brilho, Wi-Fi, Bluetooth, bateria e atalhos.
+- **Centro de controlo** no botão central do comando: som, brilho, Wi-Fi, Bluetooth, bateria e atalhos.
 - **18 troféus** e uma galeria de capturas (segura Select/Create durante um segundo num jogo).
 - **Jogar com um amigo** pelo RetroArch, na mesma rede ou com um código.
 - **Pontos guardados com imagem** e cópias automáticas das gravações.
