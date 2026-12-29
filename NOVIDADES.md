@@ -1,5 +1,8 @@
 # Novidades
 
+## 1.10.2
+- Corrigido: a capa grande e a fila "Continuar a jogar" mudavam de repente ao trocar de jogo, e os botões ficavam cinzentos por um instante ao abrir um menu. Agora muda tudo com suavidade.
+
 ## 1.10.1
 - Corrigido: no fim de uma atualização, o ambiente de trabalho aparecia por uns instantes antes de o ECLIPSE voltar. Agora o ecrã fica sempre cheio (em Wayland, com o Quickshell instalado).
 
