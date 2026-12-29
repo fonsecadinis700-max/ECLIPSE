@@ -10,9 +10,7 @@
 [![Transferências](https://img.shields.io/github/downloads/fonsecadinis700-max/ECLIPSE/total?label=transfer%C3%AAncias&color=5B2BB8)](https://github.com/fonsecadinis700-max/ECLIPSE/releases)
 ![Linux](https://img.shields.io/badge/Linux-x86__64%20%C2%B7%20ARM64-2C2546)
 
-### [⬇ PC normal (Intel / AMD)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/download/v1.9.0/ECLIPSE-x86_64.AppImage)  ·  [⬇ PC ARM64](https://github.com/fonsecadinis700-max/ECLIPSE/releases/download/v1.9.0/ECLIPSE-aarch64.AppImage)
-
-<sub>Começas na 1.9.0 e o próprio ECLIPSE oferece-te a 1.9.1: é assim que estamos a experimentar as atualizações.</sub>
+### [⬇ PC normal (Intel / AMD)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-x86_64.AppImage)  ·  [⬇ PC ARM64](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-aarch64.AppImage)
 
 [Português](#instalar) · [Português (Brasil)](#português-brasil) · [English](#english)
 
@@ -37,6 +35,7 @@
 <table>
 <tr><td><img src="imagens/centro.png" alt="Centro de controlo"></td><td><img src="imagens/temas.png" alt="Temas"></td></tr>
 <tr><td><img src="imagens/trofeus.png" alt="Troféus"></td><td><img src="imagens/atualizar.png" alt="Atualização"></td></tr>
+<tr><td colspan="2"><img src="imagens/idioma.png" alt="Escolha do idioma com bandeiras"></td></tr>
 </table>
 
 <sub>Os jogos das imagens são inventados. O ECLIPSE não inclui jogos, ROMs nem BIOS.</sub>

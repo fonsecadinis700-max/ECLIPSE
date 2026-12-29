@@ -1,4 +1,4 @@
-ECLIPSE 1.9.0
+ECLIPSE
 https://github.com/fonsecadinis700-max/ECLIPSE
 
 1. Escolhe o ficheiro certo:

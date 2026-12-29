@@ -1,5 +1,8 @@
 # Novidades
 
+## 1.9.2
+- Bandeiras animadas na escolha do idioma: Portugal, Brasil e Reino Unido.
+
 ## 1.9.1
 - Escolha do idioma antes das contas: português, português do Brasil ou inglês. Só pergunta uma vez.
 
