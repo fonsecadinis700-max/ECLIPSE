@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="imagens/logo.svg" width="120" alt="">
-
-# ECLIPSE
+<img src="imagens/abertura.png" width="100%" alt="ECLIPSE">
 
 **A tua biblioteca de jogos no Linux, com alma de consola.**
 
