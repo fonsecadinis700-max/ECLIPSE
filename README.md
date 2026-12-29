@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="imagens/abertura.png" width="100%" alt="ECLIPSE">
+<img src="imagens/introducao.webp" width="100%" alt="O eclipse abre-se para o ecrã inicial do ECLIPSE">
 
 **A tua biblioteca de jogos no Linux, com alma de consola.**
 
