@@ -1,5 +1,9 @@
 # Novidades
 
+## 1.11.0
+- **Introdução nova** para quem começa do zero: o comando responde quando carregas num botão, escolhes a cor com o ecrã a mudar logo, os jogos da Steam são encontrados sozinhos e, no fim, o eclipse abre-se para o ecrã inicial.
+- **O teu comando no ecrã**: os botões mostrados em baixo passam a ser os do comando que estás a usar.
+
 ## 1.10.3
 - **Eliminar uma conta** diretamente na página das contas. A conta principal fica sempre, e os dados da eliminada ficam guardados numa pasta à parte.
 - **Levar para outro PC** também na página das contas, com um botão para abrir a pasta onde ficou o ficheiro.
