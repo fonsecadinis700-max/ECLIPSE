@@ -1,5 +1,8 @@
 # Novidades
 
+## 1.12.1
+- Correção para uma mancha vermelha rara, por um instante, à volta da foto na página das contas. O ECLIPSE passa a poder usar mais memória gráfica (até 128 MB).
+
 ## 1.12.0
 - **Modo streamer**: esconde o teu nome, a tua foto, os avisos do ECLIPSE, a rede Wi-Fi e o código das salas. Liga-se no Centro de controlo ou em Definições, Capturas e vídeo. Os avisos de outros programas, como o Discord, silenciam-se no sistema.
 - **O teu ano em jogos**: horas, troféus e os jogos mais jogados numa imagem para partilhares. Está em Definições, Conta e cópias.
