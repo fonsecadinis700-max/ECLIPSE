@@ -1,0 +1,51 @@
+# Maintainer: fonsecadinis700-max <268385497+fonsecadinis700-max@users.noreply.github.com>
+# The program is published only as an AppImage; it is unpacked here, and updated through the package instead of by itself.
+pkgname=eclipse-launcher-bin
+pkgver=1.12.0
+pkgrel=1
+pkgdesc="Console-style game launcher for Steam, Heroic, Lutris and RetroArch, fully usable with a controller"
+arch=('x86_64' 'aarch64')
+url="https://github.com/fonsecadinis700-max/ECLIPSE"
+license=('LicenseRef-ECLIPSE')
+depends=('glibc' 'gcc-libs' 'fontconfig' 'libx11' 'libice' 'libsm' 'libxext' 'libxrandr' 'libxi' 'libxcursor' 'libglvnd' 'hicolor-icon-theme' 'xdg-utils')
+optdepends=('steam: Steam games'
+            'retroarch: console games'
+            'quickshell: pause menu on top of games'
+            'gpu-screen-recorder: video of the last 30 seconds'
+            'grim: captures on Wayland'
+            'bluez-utils: pair controllers'
+            'libnotify: notices during a game')
+provides=('eclipse-launcher')
+conflicts=('eclipse-launcher')
+options=('!strip' '!debug')
+source=("LICENSE-$pkgver.md::$url/raw/main/LICENSE.md")
+source_x86_64=("ECLIPSE-$pkgver-x86_64.AppImage::$url/releases/download/v$pkgver/ECLIPSE-x86_64.AppImage")
+source_aarch64=("ECLIPSE-$pkgver-aarch64.AppImage::$url/releases/download/v$pkgver/ECLIPSE-aarch64.AppImage")
+sha256sums=('1f4e186cb916e836dff3eddafa9bbb7a87b3d83c18415253f214f32057d3d816')
+sha256sums_x86_64=('0e62f07ecb5df1414a8509ed36d3b70782ec992c5640713a94cfecc594c88ade')
+sha256sums_aarch64=('fad8861024eea1c33d301fb2a053b1fe09b02b4ddaa6ab23811e0750e3b0b199')
+
+prepare() {
+  rm -rf squashfs-root
+  chmod +x "ECLIPSE-$pkgver-$CARCH.AppImage"
+  "./ECLIPSE-$pkgver-$CARCH.AppImage" --appimage-extract >/dev/null
+}
+
+package() {
+  install -d "$pkgdir/opt" "$pkgdir/usr/bin"
+  cp -r squashfs-root/usr/lib/eclipse "$pkgdir/opt/eclipse-launcher"
+  chmod -R u=rwX,go=rX "$pkgdir/opt/eclipse-launcher"
+  ln -s /opt/eclipse-launcher/Eclipse "$pkgdir/usr/bin/eclipse-launcher"
+  install -Dm644 squashfs-root/eclipse-launcher.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/eclipse-launcher.svg"
+  install -Dm644 "LICENSE-$pkgver.md" "$pkgdir/usr/share/licenses/$pkgname/LICENSE.md"
+  install -Dm644 /dev/stdin "$pkgdir/usr/share/applications/eclipse-launcher.desktop" <<END
+[Desktop Entry]
+Type=Application
+Name=ECLIPSE
+Comment=Game launcher
+Exec=eclipse-launcher
+Icon=eclipse-launcher
+Terminal=false
+Categories=Game;
+END
+}

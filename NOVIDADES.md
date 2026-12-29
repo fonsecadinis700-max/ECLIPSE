@@ -1,5 +1,13 @@
 # Novidades
 
+## 1.12.0
+- **Modo streamer**: esconde o teu nome, a tua foto, os avisos do ECLIPSE, a rede Wi-Fi e o código das salas. Liga-se no Centro de controlo ou em Definições, Capturas e vídeo. Os avisos de outros programas, como o Discord, silenciam-se no sistema.
+- **O teu ano em jogos**: horas, troféus e os jogos mais jogados numa imagem para partilhares. Está em Definições, Conta e cópias.
+- **Contas de criança**: o tempo dos jogos da Steam que estão na biblioteca já conta para o limite do dia. Os do Heroic e do Lutris ainda não.
+- **Recuperar uma conta** eliminada, na página das contas.
+- **Dicas na altura certa**, cada uma uma só vez. Desligam-se em Definições, Ajuda.
+- **Espanhol e francês**, com as bandeiras na escolha do idioma.
+
 ## 1.11.1
 - Corrigido: no fim da introdução, a foto ficava pequena no meio do eclipse. Agora enche a esfera toda.
 

@@ -27,11 +27,14 @@
 | 💾 **Gravações seguras** | Cópia automática das gravações do RetroArch no fim de cada sessão |
 | 👥 **Jogar com um amigo** | Salas do RetroArch na mesma rede ou com um código pela internet |
 | 🏆 **Troféus e estatísticas** | 18 troféus, horas de jogo e galeria de capturas |
+| 📅 **O teu ano em jogos** | Horas, troféus e os mais jogados numa imagem para partilhares |
 | 🎨 **Ao teu gosto** | 7 temas, a tua cor, o teu fundo, música ambiente e várias contas |
 | 🔎 **Pesquisa em qualquer lado** | Carrega no analógico direito ou em F3 |
 | 🎬 **Últimos 30 segundos** | Guarda o vídeo do que acabou de acontecer (com o `gpu-screen-recorder`) |
-| 🧒 **Contas de criança** | Tempo por dia, jogos escolhidos e PIN |
+| 🔴 **Modo streamer** | Esconde o teu nome, os avisos e o código das salas quando estás em direto |
+| 🧒 **Contas de criança** | Tempo por dia (também nos jogos da Steam), jogos escolhidos e PIN |
 | 📦 **Muda de PC** | Leva a conta e as gravações num só ficheiro |
+| 🌍 **5 línguas** | Português de Portugal e do Brasil, inglês, espanhol e francês |
 | 🔄 **Atualiza-se sozinho** | Avisa, transfere e instala sem perderes nada |
 
 <table>
@@ -39,7 +42,7 @@
 <tr><td><img src="imagens/trofeus.png" alt="Troféus"></td><td><img src="imagens/atualizar.png" alt="Atualização"></td></tr>
 <tr><td><img src="imagens/jogo.png" alt="Página de um jogo"></td><td><img src="imagens/colecoes.png" alt="Coleções em pastas"></td></tr>
 <tr><td><img src="imagens/definicoes.png" alt="Definições com separadores"></td><td><img src="imagens/comandos.png" alt="Página dos comandos"></td></tr>
-<tr><td colspan="2"><img src="imagens/idioma.png" alt="Escolha do idioma com bandeiras"></td></tr>
+<tr><td><img src="imagens/ano.png" alt="O teu ano em jogos"></td><td><img src="imagens/idioma.png" alt="Escolha do idioma com bandeiras"></td></tr>
 </table>
 
 <sub>Os jogos das imagens são inventados. O ECLIPSE não inclui jogos, ROMs nem BIOS.</sub>
@@ -59,6 +62,14 @@ chmod +x ECLIPSE-x86_64.AppImage
 
 > [!TIP]
 > Guarda o ficheiro numa pasta onde vá ficar. Se o mudares de sítio, abre-o uma vez com duplo clique e o menu fica certo outra vez.
+
+**Arch, Manjaro, CachyOS, Omarchy:** também o podes instalar como pacote. Assim, as versões novas instalam-se repetindo os comandos, e não dentro do ECLIPSE:
+
+```bash
+mkdir eclipse && cd eclipse
+curl -LO https://raw.githubusercontent.com/fonsecadinis700-max/ECLIPSE/main/arch/PKGBUILD
+makepkg -si
+```
 
 **Ajuda ter:** Steam (jogos da Steam), RetroArch (ROMs) e Quickshell (menu de pausa por cima dos jogos; sem ele, a pausa abre numa janela simples).
 
@@ -115,4 +126,4 @@ A console-style game launcher for Linux: Steam, Heroic, Lutris and ROMs in one p
 2. Right-click → Properties → allow executing as a program.
 3. Double-click it and create your local account. It then shows up in your applications menu.
 
-Change the language in **Settings → Language** (*Definições → Idioma*). New versions arrive inside ECLIPSE and keep all your data. No sign-up, no ads, no tracking. No games, ROMs or BIOS are included.
+Available in English, Portuguese, Spanish and French: you choose on the first start, or later in **Settings → Language**. New versions arrive inside ECLIPSE and keep all your data. No sign-up, no ads, no tracking. No games, ROMs or BIOS are included.
