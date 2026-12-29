@@ -1,5 +1,8 @@
 # Novidades
 
+## 1.10.1
+- Corrigido: no fim de uma atualização, o ambiente de trabalho aparecia por uns instantes antes de o ECLIPSE voltar. Agora o ecrã fica sempre cheio (em Wayland, com o Quickshell instalado).
+
 ## 1.10.0
 - **Página de cada jogo em ecrã inteiro**: horas, metas, capturas, vídeos e pontos guardados.
 - **Definições com separadores** à esquerda e **coleções em pastas** com as capas dos jogos.
