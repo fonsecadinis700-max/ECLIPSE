@@ -1,5 +1,15 @@
 # Novidades
 
+## 1.10.0
+- **Página de cada jogo em ecrã inteiro**: horas, metas, capturas, vídeos e pontos guardados.
+- **Definições com separadores** à esquerda e **coleções em pastas** com as capas dos jogos.
+- **Pesquisa em qualquer lado**: carrega no analógico direito ou em F3.
+- **Contas de criança**: em "Adicionar conta", com tempo por dia, jogos escolhidos e PIN. O tempo dos jogos abertos pela Steam não conta para o limite.
+- **Vídeo dos últimos 30 segundos**: Select/Create + R1 durante o jogo. Liga-se nas Definições e precisa do programa `gpu-screen-recorder`. Não funciona nos jogos abertos pela Steam.
+- **Página dos comandos**: bateria, Bluetooth, vibração e teste dos botões.
+- **Levar tudo para outro PC**: a tua conta e as gravações num só ficheiro. Os jogos não vão incluídos.
+- Os avisos dos troféus passam para o canto e "Continuar a jogar" já não repete o jogo escolhido.
+
 ## 1.9.2
 - Bandeiras animadas na escolha do idioma: Portugal, Brasil e Reino Unido.
 

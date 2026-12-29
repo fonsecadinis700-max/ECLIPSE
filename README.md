@@ -28,11 +28,17 @@
 | 👥 **Jogar com um amigo** | Salas do RetroArch na mesma rede ou com um código pela internet |
 | 🏆 **Troféus e estatísticas** | 18 troféus, horas de jogo e galeria de capturas |
 | 🎨 **Ao teu gosto** | 7 temas, a tua cor, o teu fundo, música ambiente e várias contas |
+| 🔎 **Pesquisa em qualquer lado** | Carrega no analógico direito ou em F3 |
+| 🎬 **Últimos 30 segundos** | Guarda o vídeo do que acabou de acontecer (com o `gpu-screen-recorder`) |
+| 🧒 **Contas de criança** | Tempo por dia, jogos escolhidos e PIN |
+| 📦 **Muda de PC** | Leva a conta e as gravações num só ficheiro |
 | 🔄 **Atualiza-se sozinho** | Avisa, transfere e instala sem perderes nada |
 
 <table>
 <tr><td><img src="imagens/centro.png" alt="Centro de controlo"></td><td><img src="imagens/temas.png" alt="Temas"></td></tr>
 <tr><td><img src="imagens/trofeus.png" alt="Troféus"></td><td><img src="imagens/atualizar.png" alt="Atualização"></td></tr>
+<tr><td><img src="imagens/jogo.png" alt="Página de um jogo"></td><td><img src="imagens/colecoes.png" alt="Coleções em pastas"></td></tr>
+<tr><td><img src="imagens/definicoes.png" alt="Definições com separadores"></td><td><img src="imagens/comandos.png" alt="Página dos comandos"></td></tr>
 <tr><td colspan="2"><img src="imagens/idioma.png" alt="Escolha do idioma com bandeiras"></td></tr>
 </table>
 
