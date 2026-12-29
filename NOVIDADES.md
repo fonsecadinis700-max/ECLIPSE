@@ -1,5 +1,8 @@
 # Novidades
 
+## 1.11.1
+- Corrigido: no fim da introdução, a foto ficava pequena no meio do eclipse. Agora enche a esfera toda.
+
 ## 1.11.0
 - **Introdução nova** para quem começa do zero: o comando responde quando carregas num botão, escolhes a cor com o ecrã a mudar logo, os jogos da Steam são encontrados sozinhos e, no fim, o eclipse abre-se para o ecrã inicial.
 - **O teu comando no ecrã**: os botões mostrados em baixo passam a ser os do comando que estás a usar.
