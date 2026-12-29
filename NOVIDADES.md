@@ -1,5 +1,9 @@
 # Novidades
 
+## 1.12.2
+- Novo ecrã de suspensão: o relógio fica dentro do eclipse, com uma luz que dá a volta a cada minuto. Ao fundo passam as imagens dos últimos jogos, com o nome e quando os jogaste. Mostra também a data e as baterias.
+- Ao fim de um minuto o ecrã escurece e o desenho gasta menos. Ao acordar, o eclipse abre-se e mostra o Início.
+
 ## 1.12.1
 - Correção para uma mancha vermelha rara, por um instante, à volta da foto na página das contas. O ECLIPSE passa a poder usar mais memória gráfica (até 128 MB).
 
