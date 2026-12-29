@@ -1,5 +1,10 @@
 # Novidades
 
+## 1.10.3
+- **Eliminar uma conta** diretamente na página das contas. A conta principal fica sempre, e os dados da eliminada ficam guardados numa pasta à parte.
+- **Levar para outro PC** também na página das contas, com um botão para abrir a pasta onde ficou o ficheiro.
+- **Contas de criança**: desligar, reiniciar ou suspender o ECLIPSE passa a pedir o PIN.
+
 ## 1.10.2
 - Corrigido: a capa grande e a fila "Continuar a jogar" mudavam de repente ao trocar de jogo, e os botões ficavam cinzentos por um instante ao abrir um menu. Agora muda tudo com suavidade.
 
