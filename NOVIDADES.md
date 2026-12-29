@@ -1,5 +1,9 @@
 # Novidades
 
+## 1.12.3
+- O teclado do ecrã aparece e desaparece com uma animação simples: sobe ao abrir e desce ao fechar.
+- Com o teclado aberto, carregar no analógico esquerdo (L3) liga e desliga o Caps Lock.
+
 ## 1.12.2
 - Novo ecrã de suspensão: o relógio fica dentro do eclipse, com uma luz que dá a volta a cada minuto. Ao fundo passam as imagens dos últimos jogos, com o nome e quando os jogaste. Mostra também a data e as baterias.
 - Ao fim de um minuto o ecrã escurece e o desenho gasta menos. Ao acordar, o eclipse abre-se e mostra o Início.
