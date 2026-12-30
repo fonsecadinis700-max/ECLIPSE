@@ -1,5 +1,11 @@
 # Novidades
 
+## 1.12.4
+- Jogos da Steam: se a Steam estiver fechada, abre escondida, sem a janela dela tapar o ECLIPSE. A Steam ainda mostra a sua janelinha "a iniciar", e as perguntas que precisem de resposta.
+- O ecrã "A iniciar" fica até o jogo aparecer. Para sair dele, carrega em B/○.
+- Quando fechas o jogo, o ECLIPSE volta logo em ecrã inteiro, sem encolher, em qualquer resolução.
+- Carregar duas vezes em Jogar já não pede o jogo duas vezes à Steam.
+
 ## 1.12.3
 - O teclado do ecrã aparece e desaparece com uma animação simples: sobe ao abrir e desce ao fechar.
 - Com o teclado aberto, carregar no analógico esquerdo (L3) liga e desliga o Caps Lock.
