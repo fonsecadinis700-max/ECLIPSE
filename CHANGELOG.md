@@ -1,0 +1,185 @@
+# What's new
+
+## 1.12.8
+- New accounts see a photosensitivity warning before the home screen. It is in all five languages, and existing accounts do not see it.
+
+**Português**
+
+- Quem cria uma conta vê um aviso de fotossensibilidade antes de entrar no ecrã inicial. Está nos cinco idiomas, e quem já tem conta não o vê.
+
+## 1.12.7
+- When creating an account, the glow around the colours is now round. It used to be cut into a square.
+
+**Português**
+
+- Ao criar a conta, o brilho à volta das cores já é redondo. Antes ficava cortado em quadrado.
+
+## 1.12.6
+- When the app opens, its window now starts dark and at full screen size. On some systems the desktop showed for a moment and ECLIPSE appeared small in a corner.
+
+**Português**
+
+- Ao abrir a app, a janela já nasce escura e do tamanho do ecrã. Antes, em alguns sistemas, via-se o ambiente de trabalho por um instante e o ECLIPSE aparecia pequeno num canto.
+
+## 1.12.5
+- Buttons no longer turn grey when you hover over them or press them: they take the theme's colour and keep their border.
+
+**Português**
+
+- Os botões já não ficam cinzentos quando passas o rato por cima ou carregas neles: ficam com a cor do tema e mantêm a borda.
+
+## 1.12.4
+- Steam games: if Steam is closed, it now opens hidden, without its window covering ECLIPSE. Steam still shows its small "starting" window, and any question that needs an answer.
+- The "Starting" screen stays until the game appears. Press B/○ to leave it.
+- When you close the game, ECLIPSE comes straight back in full screen, without shrinking, at any resolution.
+- Pressing Play twice no longer asks Steam for the game twice.
+
+**Português**
+
+- Jogos da Steam: se a Steam estiver fechada, abre escondida, sem a janela dela tapar o ECLIPSE. A Steam ainda mostra a sua janelinha "a iniciar", e as perguntas que precisem de resposta.
+- O ecrã "A iniciar" fica até o jogo aparecer. Para sair dele, carrega em B/○.
+- Quando fechas o jogo, o ECLIPSE volta logo em ecrã inteiro, sem encolher, em qualquer resolução.
+- Carregar duas vezes em Jogar já não pede o jogo duas vezes à Steam.
+
+## 1.12.3
+- The on-screen keyboard appears and disappears with a simple animation: it slides up when opening and down when closing.
+- With the keyboard open, pressing the left stick (L3) turns Caps Lock on and off.
+
+**Português**
+
+- O teclado do ecrã aparece e desaparece com uma animação simples: sobe ao abrir e desce ao fechar.
+- Com o teclado aberto, carregar no analógico esquerdo (L3) liga e desliga o Caps Lock.
+
+## 1.12.2
+- New sleep screen: the clock sits inside the eclipse, with a light that goes round once a minute. Pictures of your latest games pass in the background, with their name and when you played them. It also shows the date and the batteries.
+- After one minute the screen dims and drawing uses less power. On waking, the eclipse opens and shows Home.
+
+**Português**
+
+- Novo ecrã de suspensão: o relógio fica dentro do eclipse, com uma luz que dá a volta a cada minuto. Ao fundo passam as imagens dos últimos jogos, com o nome e quando os jogaste. Mostra também a data e as baterias.
+- Ao fim de um minuto o ecrã escurece e o desenho gasta menos. Ao acordar, o eclipse abre-se e mostra o Início.
+
+## 1.12.1
+- Fix for a rare red patch that showed for a moment around the picture on the accounts page. ECLIPSE may now use more graphics memory (up to 128 MB).
+
+**Português**
+
+- Correção para uma mancha vermelha rara, por um instante, à volta da foto na página das contas. O ECLIPSE passa a poder usar mais memória gráfica (até 128 MB).
+
+## 1.12.0
+- **Streamer mode**: hides your name, your picture, ECLIPSE's notices, the Wi-Fi network and room codes. Turn it on in the Control centre or in Settings, Captures and video. Notices from other programs, such as Discord, are silenced in the system.
+- **Your year in games**: hours, trophies and most played games in one picture to share. It is in Settings, Account and backups.
+- **Child accounts**: time in Steam games that are in the library now counts towards the daily limit. Heroic and Lutris games do not count yet.
+- **Recover a deleted account** from the accounts page.
+- **Tips at the right moment**, each shown only once. Turn them off in Settings, Help.
+- **Spanish and French**, with their flags in the language choice.
+
+**Português**
+
+- **Modo streamer**: esconde o teu nome, a tua foto, os avisos do ECLIPSE, a rede Wi-Fi e o código das salas. Liga-se no Centro de controlo ou em Definições, Capturas e vídeo. Os avisos de outros programas, como o Discord, silenciam-se no sistema.
+- **O teu ano em jogos**: horas, troféus e os jogos mais jogados numa imagem para partilhares. Está em Definições, Conta e cópias.
+- **Contas de criança**: o tempo dos jogos da Steam que estão na biblioteca já conta para o limite do dia. Os do Heroic e do Lutris ainda não.
+- **Recuperar uma conta** eliminada, na página das contas.
+- **Dicas na altura certa**, cada uma uma só vez. Desligam-se em Definições, Ajuda.
+- **Espanhol e francês**, com as bandeiras na escolha do idioma.
+
+## 1.11.1
+- Fixed: at the end of the introduction, the picture was small in the middle of the eclipse. It now fills the whole sphere.
+
+**Português**
+
+- Corrigido: no fim da introdução, a foto ficava pequena no meio do eclipse. Agora enche a esfera toda.
+
+## 1.11.0
+- **New introduction** for new users: the controller answers when you press a button, the screen changes at once as you choose the colour, Steam games are found automatically and, at the end, the eclipse opens onto the home screen.
+- **Your controller on screen**: the buttons shown at the bottom are now those of the controller you are using.
+
+**Português**
+
+- **Introdução nova** para quem começa do zero: o comando responde quando carregas num botão, escolhes a cor com o ecrã a mudar logo, os jogos da Steam são encontrados sozinhos e, no fim, o eclipse abre-se para o ecrã inicial.
+- **O teu comando no ecrã**: os botões mostrados em baixo passam a ser os do comando que estás a usar.
+
+## 1.10.3
+- **Delete an account** directly from the accounts page. The main account always stays, and the deleted account's data is kept in a separate folder.
+- **Take to another PC** is also on the accounts page, with a button that opens the folder where the file was saved.
+- **Child accounts**: turning off, restarting or suspending ECLIPSE now asks for the PIN.
+
+**Português**
+
+- **Eliminar uma conta** diretamente na página das contas. A conta principal fica sempre, e os dados da eliminada ficam guardados numa pasta à parte.
+- **Levar para outro PC** também na página das contas, com um botão para abrir a pasta onde ficou o ficheiro.
+- **Contas de criança**: desligar, reiniciar ou suspender o ECLIPSE passa a pedir o PIN.
+
+## 1.10.2
+- Fixed: the large cover and the "Continue playing" row changed abruptly when moving between games, and buttons turned grey for a moment when opening a menu. Everything now changes smoothly.
+
+**Português**
+
+- Corrigido: a capa grande e a fila "Continuar a jogar" mudavam de repente ao trocar de jogo, e os botões ficavam cinzentos por um instante ao abrir um menu. Agora muda tudo com suavidade.
+
+## 1.10.1
+- Fixed: at the end of an update, the desktop showed for a moment before ECLIPSE came back. The screen now stays covered (on Wayland, with Quickshell installed).
+
+**Português**
+
+- Corrigido: no fim de uma atualização, o ambiente de trabalho aparecia por uns instantes antes de o ECLIPSE voltar. Agora o ecrã fica sempre cheio (em Wayland, com o Quickshell instalado).
+
+## 1.10.0
+- **Full-screen page for each game**: hours, goals, captures, videos and save points.
+- **Settings with tabs** on the left, and **collections as folders** with the games' covers.
+- **Search from anywhere**: press the right stick or F3.
+- **Child accounts**: under "Add account", with daily time, chosen games and a PIN. Time in games opened through Steam does not count towards the limit.
+- **Video of the last 30 seconds**: Select/Create + R1 during a game. Turn it on in Settings; it needs the `gpu-screen-recorder` program. It does not work in games opened through Steam.
+- **Controllers page**: battery, Bluetooth, vibration and button test.
+- **Take everything to another PC**: your account and saves in a single file. Games are not included.
+- Trophy notices moved to the corner, and "Continue playing" no longer repeats the selected game.
+
+**Português**
+
+- **Página de cada jogo em ecrã inteiro**: horas, metas, capturas, vídeos e pontos guardados.
+- **Definições com separadores** à esquerda e **coleções em pastas** com as capas dos jogos.
+- **Pesquisa em qualquer lado**: carrega no analógico direito ou em F3.
+- **Contas de criança**: em "Adicionar conta", com tempo por dia, jogos escolhidos e PIN. O tempo dos jogos abertos pela Steam não conta para o limite.
+- **Vídeo dos últimos 30 segundos**: Select/Create + R1 durante o jogo. Liga-se nas Definições e precisa do programa `gpu-screen-recorder`. Não funciona nos jogos abertos pela Steam.
+- **Página dos comandos**: bateria, Bluetooth, vibração e teste dos botões.
+- **Levar tudo para outro PC**: a tua conta e as gravações num só ficheiro. Os jogos não vão incluídos.
+- Os avisos dos troféus passam para o canto e "Continuar a jogar" já não repete o jogo escolhido.
+
+## 1.9.2
+- Animated flags in the language choice: Portugal, Brazil and the United Kingdom.
+
+**Português**
+
+- Bandeiras animadas na escolha do idioma: Portugal, Brasil e Reino Unido.
+
+## 1.9.1
+- Language choice before the accounts: Portuguese, Brazilian Portuguese or English. It only asks once.
+
+**Português**
+
+- Escolha do idioma antes das contas: português, português do Brasil ou inglês. Só pergunta uma vez.
+
+## 1.9.0
+- **Updates inside ECLIPSE**: it tells you, downloads, checks and installs without losing anything.
+- **A living home screen**: animated background that follows the game, ambient music and the "Continue playing" row.
+- **7 themes**, your own colour and your own background.
+- **Automatic covers** for console games.
+- **Control centre** on the controller's centre button: sound, brightness, Wi-Fi, Bluetooth, battery and shortcuts.
+- **18 trophies** and a capture gallery (hold Select/Create for one second in a game).
+- **Play with a friend** through RetroArch, on the same network or with a code.
+- **Save points with a picture** and automatic backups of your saves.
+- Controller **vibration**, "Report a problem" and the "About ECLIPSE" page.
+- **Three languages**: Portuguese, Brazilian Portuguese and English.
+
+**Português**
+
+- **Atualizações dentro do ECLIPSE**: avisa, transfere, confere e instala sem perder nada.
+- **Início vivo**: fundo animado que acompanha o jogo, música ambiente e a fila "Continuar a jogar".
+- **7 temas**, a tua própria cor e o teu fundo.
+- **Capas automáticas** para jogos de consola.
+- **Centro de controlo** no botão central do comando: som, brilho, Wi-Fi, Bluetooth, bateria e atalhos.
+- **18 troféus** e uma galeria de capturas (segura Select/Create durante um segundo num jogo).
+- **Jogar com um amigo** pelo RetroArch, na mesma rede ou com um código.
+- **Pontos guardados com imagem** e cópias automáticas das gravações.
+- **Vibração** do comando, "Reportar um problema" e página "Acerca do ECLIPSE".
+- **Três idiomas**: português, português do Brasil e inglês.

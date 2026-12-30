@@ -1,8 +1,8 @@
-name: 💡 Ideia
-description: Algo que gostavas de ver no ECLIPSE / A suggestion
+name: 💡 Idea
+description: Something you would like to see in ECLIPSE / Uma ideia para o ECLIPSE
 labels: [enhancement]
 body:
   - type: textarea
     id: ideia
-    attributes: {label: Qual é a ideia?}
+    attributes: {label: What is your idea?, description: You can write in English or Portuguese. / Podes escrever em português.}
     validations: {required: true}

@@ -1,24 +1,124 @@
 <div align="center">
 
-<img src="imagens/introducao.webp" width="100%" alt="O eclipse abre-se para o ecrã inicial do ECLIPSE">
+<img src="imagens/introducao.webp" width="100%" alt="The eclipse opens onto the ECLIPSE home screen">
 
-**A tua biblioteca de jogos no Linux, com alma de consola.**
+**Your game library on Linux, with the soul of a console.**
 
-[![Versão](https://img.shields.io/github/v/release/fonsecadinis700-max/ECLIPSE?label=vers%C3%A3o&color=8D42FF)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest)
-[![Transferências](https://img.shields.io/github/downloads/fonsecadinis700-max/ECLIPSE/total?label=transfer%C3%AAncias&color=5B2BB8)](https://github.com/fonsecadinis700-max/ECLIPSE/releases)
+[![Version](https://img.shields.io/github/v/release/fonsecadinis700-max/ECLIPSE?label=version&color=8D42FF)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/fonsecadinis700-max/ECLIPSE/total?label=downloads&color=5B2BB8)](https://github.com/fonsecadinis700-max/ECLIPSE/releases)
 ![Linux](https://img.shields.io/badge/Linux-x86__64%20%C2%B7%20ARM64-2C2546)
 
-### [⬇ PC normal (Intel / AMD)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-x86_64.AppImage)  ·  [⬇ PC ARM64](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-aarch64.AppImage)
+### [⬇ Regular PC (Intel / AMD)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-x86_64.AppImage)  ·  [⬇ ARM64 PC](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-aarch64.AppImage)
 
 [🪟 Windows 10/11 (beta)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/download/windows-beta/ECLIPSE-windows-x86_64.exe)
 
-[Português](#instalar) · [Português (Brasil)](#português-brasil) · [English](#english)
+[English](#what-it-does) · [Português (Portugal)](#português-portugal) · [Português (Brasil)](#português-brasil)
 
-<img src="imagens/inicio.png" alt="Ecrã inicial do ECLIPSE">
+<img src="imagens/inicio.png" alt="ECLIPSE home screen">
 
 </div>
 
-## O que faz
+## What it does
+
+| | |
+|---|---|
+| 🎮 **Everything with a controller** | Opens in full screen and is fully usable with just the controller, like a console |
+| 📚 **One single library** | Steam, Heroic (Epic, GOG, Amazon), Lutris, programs, and ROMs with RetroArch |
+| 🖼️ **Automatic covers** | Finds covers for Steam games and console games |
+| ⏯️ **Pause on top of the game** | Save and load states, capture, sound, brightness and close |
+| 💾 **Safe saves** | RetroArch saves are backed up automatically at the end of each session |
+| 👥 **Play with a friend** | RetroArch rooms on the same network, or over the internet with a code |
+| 🏆 **Trophies and statistics** | 18 trophies, hours played and a capture gallery |
+| 📅 **Your year in games** | Hours, trophies and most played games in one picture to share |
+| 🎨 **Make it yours** | 7 themes, your own colour, your own background, ambient music and several accounts |
+| 🔎 **Search from anywhere** | Press the right stick or F3 |
+| 🎬 **Last 30 seconds** | Saves a video of what just happened (with `gpu-screen-recorder`) |
+| 🔴 **Streamer mode** | Hides your name, notices and room codes while you are live |
+| 🧒 **Child accounts** | Daily time limit (Steam games included), chosen games and a PIN |
+| 📦 **Change PC** | Take your account and saves in a single file |
+| 🌍 **5 languages** | English, Portuguese (Portugal and Brazil), Spanish and French |
+| 🔄 **Updates itself** | Tells you, downloads and installs without losing anything |
+
+<table>
+<tr><td><img src="imagens/centro.png" alt="Control centre"></td><td><img src="imagens/temas.png" alt="Themes"></td></tr>
+<tr><td><img src="imagens/trofeus.png" alt="Trophies"></td><td><img src="imagens/atualizar.png" alt="Update"></td></tr>
+<tr><td><img src="imagens/jogo.png" alt="A game's page"></td><td><img src="imagens/colecoes.png" alt="Collections as folders"></td></tr>
+<tr><td><img src="imagens/definicoes.png" alt="Settings with tabs"></td><td><img src="imagens/comandos.png" alt="Controllers page"></td></tr>
+<tr><td><img src="imagens/ano.png" alt="Your year in games"></td><td><img src="imagens/idioma.png" alt="Language choice with flags"></td></tr>
+</table>
+
+<sub>The games in the pictures are made up, and the pictures show the app in Portuguese. ECLIPSE does not include games, ROMs or BIOS files.</sub>
+
+## Install
+
+1. Download the file for your PC with the buttons at the top. If you are not sure which one, it is **x86_64**.
+2. Give it permission: right-click → Properties → *allow executing file as program*.
+3. Double-click it, choose your language and create your account. From then on it is in your applications menu.
+
+Or in a terminal, in the folder where the file is:
+
+```bash
+chmod +x ECLIPSE-x86_64.AppImage
+./ECLIPSE-x86_64.AppImage
+```
+
+> [!TIP]
+> Keep the file in a folder where it can stay. If you move it, open it once with a double click and the menu entry is fixed.
+
+**Arch, Manjaro, CachyOS, Omarchy:** you can also install it as a package. New versions are then installed by repeating the commands, not inside ECLIPSE:
+
+```bash
+mkdir eclipse && cd eclipse
+curl -LO https://raw.githubusercontent.com/fonsecadinis700-max/ECLIPSE/main/arch/PKGBUILD
+makepkg -si
+```
+
+**Good to have:** Steam (Steam games), RetroArch (ROMs) and Quickshell (pause menu on top of games; without it, pause opens in a simple window).
+
+### Windows (beta)
+
+Download [ECLIPSE for Windows](https://github.com/fonsecadinis700-max/ECLIPSE/releases/tag/windows-beta), put it in a folder where it can stay and open it. If "Windows protected your PC" appears, choose **More info → Run anyway**. It is the same app, but still being tested: the stable version is the Linux one.
+
+## Update
+
+ECLIPSE tells you when there is a new version. Choose **Update now** and it restarts already updated. Only the AppImage is replaced: accounts, games, play time and settings stay in `~/.local/share/eclipse-appimage`.
+
+Every update is signed and checked before it is installed. If the new version does not open, it goes back to the previous one by itself.
+
+Coming from **1.8**? That one could not update itself yet: download this one once. Your account is still there.
+
+## Privacy
+
+No sign-up, online accounts, ads or data collection. The internet is only used to:
+
+- ask GitHub whether there is a new version;
+- get covers and descriptions from Steam, and covers from the libretro collection;
+- play with a friend, if you create or look for a room.
+
+The first two can be turned off in Settings.
+
+## Problems?
+
+In ECLIPSE: **Settings → Report a problem**. It makes a file without names or personal folders, which you can add to a [new issue](https://github.com/fonsecadinis700-max/ECLIPSE/issues/new/choose).
+
+<details><summary><b>"No application to open this file"</b></summary>
+
+Your file manager does not open AppImages. Use the two terminal commands under Install once; after that, open it from the applications menu.
+</details>
+<details><summary><b>Remove everything</b></summary>
+
+Delete the AppImage and, in `~/.local/share`, the folder `eclipse-appimage`, the file `applications/eclipse-appimage.desktop` and `icons/hicolor/scalable/apps/eclipse-appimage.svg`.
+</details>
+
+[What's new in each version](CHANGELOG.md) · [License](LICENSE.md) · [Third-party licenses](THIRD-PARTY-LICENSES.md)
+
+---
+
+## Português (Portugal)
+
+**A tua biblioteca de jogos no Linux, com alma de consola.**
+
+### O que faz
 
 | | |
 |---|---|
@@ -39,19 +139,11 @@
 | 🌍 **5 línguas** | Português de Portugal e do Brasil, inglês, espanhol e francês |
 | 🔄 **Atualiza-se sozinho** | Avisa, transfere e instala sem perderes nada |
 
-<table>
-<tr><td><img src="imagens/centro.png" alt="Centro de controlo"></td><td><img src="imagens/temas.png" alt="Temas"></td></tr>
-<tr><td><img src="imagens/trofeus.png" alt="Troféus"></td><td><img src="imagens/atualizar.png" alt="Atualização"></td></tr>
-<tr><td><img src="imagens/jogo.png" alt="Página de um jogo"></td><td><img src="imagens/colecoes.png" alt="Coleções em pastas"></td></tr>
-<tr><td><img src="imagens/definicoes.png" alt="Definições com separadores"></td><td><img src="imagens/comandos.png" alt="Página dos comandos"></td></tr>
-<tr><td><img src="imagens/ano.png" alt="O teu ano em jogos"></td><td><img src="imagens/idioma.png" alt="Escolha do idioma com bandeiras"></td></tr>
-</table>
-
 <sub>Os jogos das imagens são inventados. O ECLIPSE não inclui jogos, ROMs nem BIOS.</sub>
 
-## Instalar
+### Instalar
 
-1. Transfere o ficheiro do teu PC nos botões lá de cima. Se não sabes qual é, é o **x86_64**.
+1. Transfere o ficheiro do teu PC nos botões do topo da página. Se não sabes qual é, é o **x86_64**.
 2. Dá-lhe permissão: botão direito → Propriedades → *permitir executar como programa*.
 3. Abre-o com duplo clique e cria a tua conta. A partir daí aparece no menu de aplicações.
 
@@ -75,11 +167,11 @@ makepkg -si
 
 **Ajuda ter:** Steam (jogos da Steam), RetroArch (ROMs) e Quickshell (menu de pausa por cima dos jogos; sem ele, a pausa abre numa janela simples).
 
-### Windows (beta)
+#### Windows (beta)
 
 Transfere o [ECLIPSE para Windows](https://github.com/fonsecadinis700-max/ECLIPSE/releases/tag/windows-beta), põe-no numa pasta onde vá ficar e abre-o. Se aparecer "O Windows protegeu o seu PC", carrega em **Mais informações → Executar mesmo assim**. É a mesma app, mas ainda em testes: a versão estável é a de Linux.
 
-## Atualizar
+### Atualizar
 
 O ECLIPSE avisa quando há uma versão nova. Carregas em **Atualizar agora** e ele reinicia já atualizado. Só o AppImage é trocado: contas, jogos, tempo de jogo e definições ficam em `~/.local/share/eclipse-appimage`.
 
@@ -87,7 +179,7 @@ Cada atualização vem assinada e é conferida antes de ser instalada. Se a vers
 
 Vens da **1.8**? Essa ainda não se atualizava: transfere esta uma vez. A tua conta continua lá.
 
-## Privacidade
+### Privacidade
 
 Não há registo, contas online, publicidade nem recolha de dados. A internet só é usada para:
 
@@ -97,20 +189,20 @@ Não há registo, contas online, publicidade nem recolha de dados. A internet s�
 
 As duas primeiras desligam-se nas Definições.
 
-## Problemas?
+### Problemas?
 
 No ECLIPSE: **Definições → Reportar um problema**. Fica um ficheiro sem nomes nem pastas pessoais, que podes juntar a um [novo pedido](https://github.com/fonsecadinis700-max/ECLIPSE/issues/new/choose).
 
 <details><summary><b>"Nenhuma aplicação para abrir"</b></summary>
 
-O teu gestor de ficheiros não abre AppImage. Usa uma vez os dois comandos do terminal lá de cima; depois abre pelo menu de aplicações.
+O teu gestor de ficheiros não abre AppImage. Usa uma vez os dois comandos do terminal que estão em Instalar; depois abre pelo menu de aplicações.
 </details>
 <details><summary><b>Apagar tudo</b></summary>
 
 Apaga o AppImage e, em `~/.local/share`, a pasta `eclipse-appimage`, o ficheiro `applications/eclipse-appimage.desktop` e `icons/hicolor/scalable/apps/eclipse-appimage.svg`.
 </details>
 
-[Novidades de cada versão](NOVIDADES.md) · [Licença](LICENSE.md) · [Licenças de terceiros](LICENCAS-DE-TERCEIROS.md)
+[Novidades de cada versão](CHANGELOG.md) · [Licença](LICENSE.md) · [Licenças de terceiros](THIRD-PARTY-LICENSES.md)
 
 ---
 
@@ -123,13 +215,3 @@ Launcher de jogos para Linux com cara de console: Steam, Heroic, Lutris e ROMs e
 3. Abra com duplo clique e crie a sua conta. Ele passa a aparecer no menu de aplicativos.
 
 O idioma muda em **Configurações → Idioma**. As próximas versões chegam pelo próprio ECLIPSE, sem perder nada.
-
-## English
-
-A console-style game launcher for Linux: Steam, Heroic, Lutris and ROMs in one place, fully usable with a controller.
-
-1. Download the file for your PC from the buttons above (if unsure, **x86_64**).
-2. Right-click → Properties → allow executing as a program.
-3. Double-click it and create your local account. It then shows up in your applications menu.
-
-Available in English, Portuguese, Spanish and French: you choose on the first start, or later in **Settings → Language**. New versions arrive inside ECLIPSE and keep all your data. No sign-up, no ads, no tracking. No games, ROMs or BIOS are included.

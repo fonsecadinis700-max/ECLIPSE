@@ -21,7 +21,7 @@ options=('!strip' '!debug')
 source=("LICENSE-$pkgver.md::$url/raw/main/LICENSE.md")
 source_x86_64=("ECLIPSE-$pkgver-x86_64.AppImage::$url/releases/download/v$pkgver/ECLIPSE-x86_64.AppImage")
 source_aarch64=("ECLIPSE-$pkgver-aarch64.AppImage::$url/releases/download/v$pkgver/ECLIPSE-aarch64.AppImage")
-sha256sums=('1f4e186cb916e836dff3eddafa9bbb7a87b3d83c18415253f214f32057d3d816')
+sha256sums=('0107d11900da0d71631406abef3cbac72df91a48748102fb6ee7e32aa71b21c9')
 sha256sums_x86_64=('5dbf35730816121a91fb6f72154edb3c873ae54becae2423cf30dae7e19d734b')
 sha256sums_aarch64=('ac4d7eb01ad15ace1343f4d9a88590c3af98c7d01e87aeb7d032400aa4a8d85c')
 

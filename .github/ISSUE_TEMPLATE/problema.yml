@@ -1,21 +1,21 @@
-name: 🐞 Problema
-description: Algo não funciona como devia / Something is not working
+name: 🐞 Problem
+description: Something is not working / Algo não funciona como devia
 labels: [bug]
 body:
   - type: textarea
     id: o-que
-    attributes: {label: O que aconteceu?, description: O que estavas a fazer e o que correu mal. / What were you doing and what went wrong?}
+    attributes: {label: What happened?, description: What were you doing and what went wrong? / O que estavas a fazer e o que correu mal?}
     validations: {required: true}
   - type: dropdown
     id: pc
-    attributes: {label: Qual AppImage?, options: [x86_64 (Intel / AMD), aarch64 (ARM64)]}
+    attributes: {label: Which file?, options: [Linux x86_64 (Intel / AMD), Linux aarch64 (ARM64), Windows (beta)]}
     validations: {required: true}
   - type: input
     id: versao
-    attributes: {label: Versão do ECLIPSE, description: Definições → Acerca do ECLIPSE, placeholder: 1.9.1}
+    attributes: {label: ECLIPSE version, description: Settings → About ECLIPSE / Definições → Acerca do ECLIPSE, placeholder: 1.12.8}
   - type: input
     id: sistema
-    attributes: {label: Distribuição e ambiente, placeholder: "Fedora 43, KDE"}
+    attributes: {label: System and desktop, placeholder: "Fedora 43, KDE"}
   - type: textarea
     id: relatorio
-    attributes: {label: Relatório, description: "Cola aqui o ficheiro de Definições → Reportar um problema. Os nomes e as pastas pessoais já foram retirados, mas lê-o antes de enviar.", render: text}
+    attributes: {label: Report, description: "Paste the file from Settings → Report a problem. Names and personal folders are already removed, but read it before sending. / Cola aqui o ficheiro de Definições → Reportar um problema e lê-o antes de enviar.", render: text}
