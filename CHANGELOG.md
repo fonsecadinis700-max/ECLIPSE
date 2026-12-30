@@ -1,5 +1,22 @@
 # What's new
 
+## 1.12.11
+- The Play button and the wave on the home slowly take the colour of the chosen game.
+- When you play, the game's cover grows from its place until it fills the screen.
+- Games without a cover get one drawn by ECLIPSE. Each game always keeps the same picture and colour.
+- The page of a game shows more of its picture, and your screenshots are larger.
+- Settings use large switches in the colour of the theme instead of small boxes.
+- Small fixes: the letter J is no longer cut off, nor is the glow of the first game; clearer icons; play history in hours and minutes.
+
+**Português**
+
+- O botão Jogar e a onda do Início ganham devagar a cor do jogo escolhido.
+- Ao jogar, a capa cresce a partir do seu lugar até encher o ecrã.
+- Os jogos sem capa têm uma desenhada pelo ECLIPSE. Cada jogo fica sempre com o mesmo desenho e a mesma cor.
+- A página do jogo mostra mais da imagem, e as tuas capturas são maiores.
+- As Definições têm interruptores grandes na cor do tema, em vez de caixinhas.
+- Acertos: a letra J já não aparece cortada, nem o brilho do primeiro jogo; ícones mais claros; histórico em horas e minutos.
+
 ## 1.12.10
 - Discord: your profile now shows that you are on ECLIPSE and the game you are playing. It needs the Discord app open on the same PC; it does not work with Discord in the browser.
 - It is on by default. Turn it off in Settings > Internet. Streamer mode hides the game's name, hidden games are not named, and child accounts show nothing.
