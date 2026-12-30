@@ -1,5 +1,8 @@
 # Novidades
 
+## 1.12.7
+- Ao criar a conta, o brilho à volta das cores já é redondo. Antes ficava cortado em quadrado.
+
 ## 1.12.6
 - Ao abrir a app, a janela já nasce escura e do tamanho do ecrã. Antes, em alguns sistemas, via-se o ambiente de trabalho por um instante e o ECLIPSE aparecia pequeno num canto.
 
