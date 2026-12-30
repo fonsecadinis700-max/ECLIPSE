@@ -97,6 +97,8 @@ No sign-up, online accounts, ads or data collection. The internet is only used t
 
 The first two can be turned off in Settings.
 
+On Linux, if the Discord app is open on the same PC, ECLIPSE tells it that you are on ECLIPSE and which game you are playing, so that it shows on your profile. This can be turned off in Settings too.
+
 ## Problems?
 
 In ECLIPSE: **Settings → Report a problem**. It makes a file without names or personal folders, which you can add to a [new issue](https://github.com/fonsecadinis700-max/ECLIPSE/issues/new/choose).
@@ -188,6 +190,8 @@ Não há registo, contas online, publicidade nem recolha de dados. A internet s�
 - jogar com um amigo, se criares ou procurares uma sala.
 
 As duas primeiras desligam-se nas Definições.
+
+No Linux, se a app do Discord estiver aberta no mesmo PC, o ECLIPSE diz-lhe que estás no ECLIPSE e que jogo tens aberto, para aparecer no teu perfil. Também se desliga nas Definições.
 
 ### Problemas?
 

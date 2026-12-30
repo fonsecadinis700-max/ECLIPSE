@@ -1,5 +1,14 @@
 # What's new
 
+## 1.12.10
+- Discord: your profile now shows that you are on ECLIPSE and the game you are playing. It needs the Discord app open on the same PC; it does not work with Discord in the browser.
+- It is on by default. Turn it off in Settings > Internet. Streamer mode hides the game's name, hidden games are not named, and child accounts show nothing.
+
+**Português**
+
+- Discord: o teu perfil já mostra que estás no ECLIPSE e o jogo que tens aberto. Precisa da app do Discord aberta no mesmo PC; com o Discord no navegador não funciona.
+- Vem ligado. Desliga-se em Definições > Internet. O modo streamer esconde o nome do jogo, os jogos escondidos não são nomeados e as contas de criança não mostram nada.
+
 ## 1.12.9
 - KDE and GNOME: the pause menu, going back to the game and returning to ECLIPSE now work there too. Until now they only worked fully on Hyprland and Sway. On GNOME, games that run as native Wayland windows still cannot be brought to the front by ECLIPSE; Steam and Proton games are not affected.
 - The screen no longer turns off or locks while you play or use ECLIPSE with a controller. Paused or idle, your PC's normal settings apply.
