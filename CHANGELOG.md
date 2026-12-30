@@ -1,5 +1,26 @@
 # What's new
 
+## 1.12.13
+- **The library scrolls.** No more pages: go down to the last game, and in collections too. Only the pictures near the screen stay in memory.
+- **Add game, all new.** Three steps: say where the game is from (this PC, a console, Steam, Heroic or Lutris), pick it from the games ECLIPSE found, and see its cover before you save, or save and play. No typing, and everything works with a controller. The full form is still there under More options.
+- **L1 and R1 go all the way.** They pass over Settings without opening it and reach the bell, power and profile. Inside Settings they move between tabs.
+- **Only games in the library.** Steam runtimes, Proton and SteamVR stay hidden unless you ask for them in Settings, wherever they were imported from.
+- Each option in Settings has its own icon.
+- Fixed: the circles were off-centre when choosing a theme in the first setup.
+- Fixed: ECLIPSE could appear twice in the applications menu when installed with Gear Lever.
+- Fixed: with a controller, going down in Add game skipped the text fields.
+
+**Português**
+
+- **A biblioteca desliza.** Acabaram as páginas: desce até ao último jogo, e nas coleções também. Só ficam em memória as imagens perto do ecrã.
+- **Adicionar jogo, feito de novo.** Três passos: dizes de onde vem o jogo (este PC, consola, Steam, Heroic ou Lutris), escolhes entre os que o ECLIPSE encontrou e vês a capa antes de guardar, ou guardas e jogas. Sem escrever nada, e tudo com o comando. O formulário completo continua em Mais opções.
+- **L1 e R1 vão até ao fim.** Passam pelas Definições sem as abrir e chegam ao sino, à energia e ao perfil. Dentro das Definições mudam de separador.
+- **Só jogos na biblioteca.** Os runtimes da Steam, o Proton e o SteamVR ficam escondidos, a não ser que os peças nas Definições, venham de onde vierem.
+- Cada opção das Definições tem o seu ícone.
+- Corrigido: os círculos estavam descentrados na escolha do tema, na primeira configuração.
+- Corrigido: o ECLIPSE podia aparecer duas vezes no menu de aplicações quando instalado com o Gear Lever.
+- Corrigido: com o comando, descer em Adicionar jogo saltava os campos de texto.
+
 ## 1.12.12
 - **What shall I play?** replaces "Surprise me" in the library: say how much time you have and what you feel like, and ECLIPSE suggests three of your games. It uses the length of your own past sessions.
 - **Real covers for PC games.** Local, Heroic and Lutris games without a picture look for one on Steam by name, with the description. Only when the name is the same, and never replacing a picture you have. This sends the name of those games to Steam; you can turn it off in Settings → Internet.
