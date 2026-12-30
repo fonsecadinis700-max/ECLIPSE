@@ -1,5 +1,20 @@
 # What's new
 
+## 1.12.9
+- KDE and GNOME: the pause menu, going back to the game and returning to ECLIPSE now work there too. Until now they only worked fully on Hyprland and Sway. On GNOME, games that run as native Wayland windows still cannot be brought to the front by ECLIPSE; Steam and Proton games are not affected.
+- The screen no longer turns off or locks while you play or use ECLIPSE with a controller. Paused or idle, your PC's normal settings apply.
+- Screenshots now work on systems without a capture tool, such as recent GNOME. The first time, the system may ask for permission.
+- Games from Steam installed through Snap are found.
+- An unexpected error on a screen no longer closes the whole app.
+
+**Português**
+
+- KDE e GNOME: o menu de pausa, voltar ao jogo e voltar ao ECLIPSE já funcionam lá também. Até aqui só funcionavam por completo em Hyprland e Sway. No GNOME, o ECLIPSE ainda não consegue trazer para a frente jogos que correm como janelas Wayland nativas; os da Steam e do Proton não são afetados.
+- O ecrã já não se apaga nem bloqueia enquanto jogas ou usas o ECLIPSE com o comando. Em pausa ou parado, valem as definições normais do teu PC.
+- As capturas de ecrã já funcionam em sistemas sem ferramenta de captura, como o GNOME recente. Da primeira vez, o sistema pode pedir autorização.
+- Os jogos da Steam instalada por Snap são encontrados.
+- Um erro inesperado num ecrã já não fecha a app inteira.
+
 ## 1.12.8
 - New accounts see a photosensitivity warning before the home screen. It is in all five languages, and existing accounts do not see it.
 
