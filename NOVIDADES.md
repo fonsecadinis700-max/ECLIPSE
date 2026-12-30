@@ -1,5 +1,8 @@
 # Novidades
 
+## 1.12.6
+- Ao abrir a app, a janela já nasce escura e do tamanho do ecrã. Antes, em alguns sistemas, via-se o ambiente de trabalho por um instante e o ECLIPSE aparecia pequeno num canto.
+
 ## 1.12.5
 - Os botões já não ficam cinzentos quando passas o rato por cima ou carregas neles: ficam com a cor do tema e mantêm a borda.
 
