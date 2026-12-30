@@ -1,5 +1,8 @@
 # Novidades
 
+## 1.12.8
+- Quem cria uma conta vê um aviso de fotossensibilidade antes de entrar no ecrã inicial. Está nos cinco idiomas, e quem já tem conta não o vê.
+
 ## 1.12.7
 - Ao criar a conta, o brilho à volta das cores já é redondo. Antes ficava cortado em quadrado.
 
