@@ -1,5 +1,22 @@
 # What's new
 
+## 1.12.12
+- **What shall I play?** replaces "Surprise me" in the library: say how much time you have and what you feel like, and ECLIPSE suggests three of your games. It uses the length of your own past sessions.
+- **Real covers for PC games.** Local, Heroic and Lutris games without a picture look for one on Steam by name, with the description. Only when the name is the same, and never replacing a picture you have. This sends the name of those games to Steam; you can turn it off in Settings → Internet.
+- **Status and note.** Mark a game as in progress, finished or for later, and leave yourself a note. It shows on the home and when you open the game, and the library can be filtered by status.
+- **RetroAchievements.** Connect your account in Settings → Internet to see your achievements on the page of each console game. The key is kept in its own file and is never part of backups or reports.
+- **Each theme has its own sounds.** The ECLIPSE theme sounds as before.
+- Fixed: in other languages, some library buttons stayed in Portuguese until the library was opened.
+
+**Português**
+
+- **O que jogo hoje?** substitui o "Sortear" na biblioteca: dizes quanto tempo tens e o que te apetece, e o ECLIPSE sugere três jogos teus. Usa a duração das tuas sessões anteriores.
+- **Capas verdadeiras nos jogos de PC.** Os jogos locais, do Heroic e do Lutris sem imagem procuram uma na Steam pelo nome, com a descrição. Só quando o nome é o mesmo, e nunca troca uma imagem tua. Para isso, o nome desses jogos é enviado à Steam; desliga-se em Definições → Internet.
+- **Estado e nota.** Marca um jogo como a meio, acabado ou para depois, e deixa uma nota. Aparece no Início e quando abres o jogo, e a biblioteca filtra-se por estado.
+- **RetroAchievements.** Liga a tua conta em Definições → Internet para veres as conquistas na página de cada jogo de consola. A chave fica num ficheiro próprio e nunca vai nas cópias nem nos relatórios.
+- **Cada tema tem os seus sons.** O tema ECLIPSE soa como antes.
+- Corrigido: noutros idiomas, alguns botões da biblioteca ficavam em português até a abrires.
+
 ## 1.12.11
 - The Play button and the wave on the home slowly take the colour of the chosen game.
 - When you play, the game's cover grows from its place until it fills the screen.
