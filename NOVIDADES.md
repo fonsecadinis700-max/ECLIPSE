@@ -1,5 +1,8 @@
 # Novidades
 
+## 1.12.5
+- Os botões já não ficam cinzentos quando passas o rato por cima ou carregas neles: ficam com a cor do tema e mantêm a borda.
+
 ## 1.12.4
 - Jogos da Steam: se a Steam estiver fechada, abre escondida, sem a janela dela tapar o ECLIPSE. A Steam ainda mostra a sua janelinha "a iniciar", e as perguntas que precisem de resposta.
 - O ecrã "A iniciar" fica até o jogo aparecer. Para sair dele, carrega em B/○.
