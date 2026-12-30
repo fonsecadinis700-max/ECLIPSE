@@ -10,6 +10,8 @@
 
 ### [⬇ PC normal (Intel / AMD)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-x86_64.AppImage)  ·  [⬇ PC ARM64](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-aarch64.AppImage)
 
+[🪟 Windows 10/11 (beta)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/download/windows-beta/ECLIPSE-windows-x86_64.exe)
+
 [Português](#instalar) · [Português (Brasil)](#português-brasil) · [English](#english)
 
 <img src="imagens/inicio.png" alt="Ecrã inicial do ECLIPSE">
@@ -72,6 +74,10 @@ makepkg -si
 ```
 
 **Ajuda ter:** Steam (jogos da Steam), RetroArch (ROMs) e Quickshell (menu de pausa por cima dos jogos; sem ele, a pausa abre numa janela simples).
+
+### Windows (beta)
+
+Transfere o [ECLIPSE para Windows](https://github.com/fonsecadinis700-max/ECLIPSE/releases/tag/windows-beta), põe-no numa pasta onde vá ficar e abre-o. Se aparecer "O Windows protegeu o seu PC", carrega em **Mais informações → Executar mesmo assim**. É a mesma app, mas ainda em testes: a versão estável é a de Linux.
 
 ## Atualizar
 
