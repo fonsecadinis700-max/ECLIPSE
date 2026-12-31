@@ -1,5 +1,24 @@
 # What's new
 
+## 1.12.19
+RetroArch installs from inside ECLIPSE, old games come in by themselves, and themes can move.
+
+- **RetroArch, without leaving ECLIPSE.** Choose Add game, then Console. If RetroArch is missing, a page asks which consoles you want, with those of your games already ticked, and installs everything with one button. No terminal, no password and no store.
+- **It shows up when you need it.** A game whose console is missing offers to install it, and opens when it is done. It is also in Settings → Games and in the search. If you already have RetroArch, yours stays in charge and you can add the consoles you lack.
+- **Official and separate.** The files come from the RetroArch project's own server and are checked before use. They go into ECLIPSE's folder: your RetroArch settings are not touched, and it can be uninstalled from the same page. Games and BIOS are not included. ECLIPSE tells you when a console needs its BIOS.
+- **Old games come in by themselves.** Put them in the ROMs folder (`Games/roms`, or another one you choose) and they show up in the library, each under its console. They are only read, never moved or changed. A game you remove from the library stays out, and a child account does not get them. It is in Settings → Games, where it can be turned off.
+- **Moving scenes.** Ten moving backgrounds, each with its own colours, inside the themes page. Nothing changes until you choose one. They rest when you are not on Home, and need `ffmpeg` to move; without it they stay still.
+
+**Português**
+
+O RetroArch instala-se dentro do ECLIPSE, os jogos antigos entram sozinhos, e os temas podem mexer-se.
+
+- **O RetroArch, sem sair do ECLIPSE.** Escolhe Adicionar jogo e depois Consola. Se faltar o RetroArch, uma página pergunta que consolas queres, com as dos teus jogos já marcadas, e instala tudo com um botão. Sem terminal, sem palavra-passe e sem loja.
+- **Aparece quando faz falta.** Um jogo de uma consola que falta oferece instalá-la, e abre no fim. Também está em Definições → Jogos e na pesquisa. Se já tens o RetroArch, o teu continua a mandar e podes juntar as consolas que faltam.
+- **Oficial e à parte.** Os ficheiros vêm do servidor do próprio projeto RetroArch e são verificados antes de serem usados. Ficam na pasta do ECLIPSE: as tuas definições do RetroArch não são tocadas, e desinstala-se na mesma página. Não traz jogos nem BIOS. O ECLIPSE avisa quando uma consola precisa da BIOS.
+- **Os jogos antigos entram sozinhos.** Põe-nos na pasta de ROMs (`Games/roms`, ou outra que escolhas) e aparecem na biblioteca, cada um na sua consola. Só são lidos, nunca movidos nem alterados. Um jogo que tires da biblioteca não volta, e uma conta de criança não os recebe. Está em Definições → Jogos, onde se pode desligar.
+- **Cenários animados.** Dez fundos que se mexem, cada um com as suas cores, dentro da página dos temas. Nada muda até escolheres um. Descansam quando não estás no Início, e precisam do `ffmpeg` para se mexerem; sem ele ficam parados.
+
 ## 1.12.18
 Steam and PC games are now laptops.
 

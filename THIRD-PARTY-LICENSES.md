@@ -10,6 +10,7 @@ Included in the AppImages:
 | [Skia](https://skia.org) | BSD 3-Clause |
 | [HarfBuzz](https://github.com/harfbuzz/harfbuzz) | Old MIT |
 | [Tmds.DBus.Protocol](https://github.com/tmds/Tmds.DBus) | MIT |
+| [SharpCompress](https://github.com/adamhathcock/sharpcompress) | MIT |
 | [MicroCom](https://github.com/kekekeks/MicroCom) | MIT |
 | [ICU](https://github.com/unicode-org/icu) | Unicode License |
 | [Noto Sans](https://fonts.google.com/noto) | SIL Open Font License 1.1 |

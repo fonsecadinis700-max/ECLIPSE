@@ -22,6 +22,8 @@
 |---|---|
 | 🎮 **Everything with a controller** | Opens in full screen and is fully usable with just the controller, like a console |
 | 📚 **One single library** | Steam, Heroic (Epic, GOG, Amazon), Lutris, programs, and ROMs with RetroArch |
+| 🧩 **RetroArch in one button** | Pick your consoles and ECLIPSE installs the emulator, without a terminal or a password |
+| 📥 **Old games by themselves** | Drop your games in one folder and they join the library, each under its console |
 | 🗄️ **A shelf of games** | Cases that open, cartridges, and laptops that play the trailer of your PC games, or a plain list of covers |
 | 🖼️ **Automatic covers** | Finds covers for Steam, PC and console games, and draws one for the rest |
 | 🎲 **What shall I play?** | Say how much time you have, and it suggests three of your games |
@@ -32,7 +34,7 @@
 | 🏆 **Trophies and statistics** | 18 trophies, hours played and a capture gallery |
 | 🕹️ **RetroAchievements** | Your achievements on the page of each console game (needs a free account there) |
 | 📅 **Your year in games** | Hours, trophies and most played games in one picture to share |
-| 🎨 **Make it yours** | 7 themes with their own sounds, your own background, ambient music and several accounts |
+| 🎨 **Make it yours** | 7 themes with their own sounds, 10 moving scenes, your own background, ambient music and several accounts |
 | 🔎 **Search from anywhere** | Press the right stick or F3 |
 | 🎬 **Last 30 seconds** | Saves a video of what just happened (with `gpu-screen-recorder`) |
 | 🔴 **Streamer mode** | Hides your name, notices and room codes while you are live |
@@ -77,7 +79,7 @@ curl -LO https://raw.githubusercontent.com/fonsecadinis700-max/ECLIPSE/main/arch
 makepkg -si
 ```
 
-**Good to have:** Steam (Steam games), RetroArch (ROMs), ffmpeg (trailers) and Quickshell (pause menu on top of games; without it, pause opens in a simple window).
+**Good to have:** Steam (Steam games), RetroArch (ROMs; ECLIPSE can install it), ffmpeg (trailers and moving scenes) and Quickshell (pause menu on top of games; without it, pause opens in a simple window).
 
 ## Update
 
@@ -94,7 +96,8 @@ No sign-up, online accounts, ads or data collection. The internet is only used t
 - ask GitHub whether there is a new version;
 - get covers, descriptions and trailers from Steam, by the number of the game or by its name when it did not come from Steam, and covers from the libretro collection;
 - see your achievements, if you connect a RetroAchievements account. Your key stays on your computer and is only sent there;
-- play with a friend, if you create or look for a room.
+- play with a friend, if you create or look for a room;
+- download RetroArch and its consoles from the RetroArch project, if you ask ECLIPSE to install them.
 
 The first two can be turned off in Settings.
 
@@ -127,6 +130,8 @@ Delete the AppImage and, in `~/.local/share`, the folder `eclipse-appimage`, the
 |---|---|
 | 🎮 **Tudo com o comando** | Abre em ecrã inteiro e navega-se só com o comando, como numa consola |
 | 📚 **Uma só biblioteca** | Steam, Heroic (Epic, GOG, Amazon), Lutris, programas e ROMs com RetroArch |
+| 🧩 **RetroArch com um botão** | Escolhes as consolas e o ECLIPSE instala o emulador, sem terminal nem palavra-passe |
+| 📥 **Jogos antigos sozinhos** | Põe os jogos numa pasta e entram na biblioteca, cada um na sua consola |
 | 🗄️ **Uma estante de jogos** | Caixas que abrem, cartuchos, e portáteis que passam o trailer dos jogos de PC, ou só a lista das capas |
 | 🖼️ **Capas automáticas** | Procura a capa dos jogos da Steam, de PC e de consola, e desenha uma para os outros |
 | 🎲 **O que jogo hoje?** | Diz quanto tempo tens, e ele sugere três jogos teus |
@@ -137,7 +142,7 @@ Delete the AppImage and, in `~/.local/share`, the folder `eclipse-appimage`, the
 | 🏆 **Troféus e estatísticas** | 18 troféus, horas de jogo e galeria de capturas |
 | 🕹️ **RetroAchievements** | As tuas conquistas na página de cada jogo de consola (precisa de uma conta gratuita lá) |
 | 📅 **O teu ano em jogos** | Horas, troféus e os mais jogados numa imagem para partilhares |
-| 🎨 **Ao teu gosto** | 7 temas com sons próprios, o teu fundo, música ambiente e várias contas |
+| 🎨 **Ao teu gosto** | 7 temas com sons próprios, 10 cenários animados, o teu fundo, música ambiente e várias contas |
 | 🔎 **Pesquisa em qualquer lado** | Carrega no analógico direito ou em F3 |
 | 🎬 **Últimos 30 segundos** | Guarda o vídeo do que acabou de acontecer (com o `gpu-screen-recorder`) |
 | 🔴 **Modo streamer** | Esconde o teu nome, os avisos e o código das salas quando estás em direto |
@@ -172,7 +177,7 @@ curl -LO https://raw.githubusercontent.com/fonsecadinis700-max/ECLIPSE/main/arch
 makepkg -si
 ```
 
-**Ajuda ter:** Steam (jogos da Steam), RetroArch (ROMs), ffmpeg (trailers) e Quickshell (menu de pausa por cima dos jogos; sem ele, a pausa abre numa janela simples).
+**Ajuda ter:** Steam (jogos da Steam), RetroArch (ROMs; o ECLIPSE pode instalá-lo), ffmpeg (trailers e cenários animados) e Quickshell (menu de pausa por cima dos jogos; sem ele, a pausa abre numa janela simples).
 
 ### Atualizar
 
@@ -189,7 +194,8 @@ Não há registo, contas online, publicidade nem recolha de dados. A internet s�
 - perguntar ao GitHub se há uma versão nova;
 - pedir capas, descrições e trailers à Steam, pelo número do jogo ou pelo nome quando não veio da Steam, e capas à coleção do libretro;
 - ver as tuas conquistas, se ligares uma conta do RetroAchievements. A tua chave fica no teu computador e só é enviada para lá;
-- jogar com um amigo, se criares ou procurares uma sala.
+- jogar com um amigo, se criares ou procurares uma sala;
+- descarregar o RetroArch e as consolas do projeto RetroArch, se pedires ao ECLIPSE para os instalar.
 
 As duas primeiras desligam-se nas Definições.
 
