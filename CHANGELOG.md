@@ -1,5 +1,16 @@
 # What's new
 
+## 1.12.22
+- **Cartridge and disc, always in sight.** They now go into the console when you play from Home as well, not only from the shelf, and the game opens once the animation has ended.
+- **Closing a game, with nothing on top.** On desktops other than Hyprland and the like, the animation now waits for the game to leave the screen, and it also appears when you close the game from the emulator.
+- **Safer updates.** ECLIPSE only offers a version once its file is complete online, always takes the one that is published at that moment, stops if it was withdrawn, and checks the file again right before installing it.
+
+**Português**
+
+- **Cartucho e disco, sempre à vista.** Entram agora na consola também quando jogas pelo Início, e não só pela estante, e o jogo abre quando a animação acaba.
+- **Fechar um jogo, sem nada por cima.** Fora do Hyprland e semelhantes, a animação espera agora que o jogo saia do ecrã, e aparece também quando o fechas pelo emulador.
+- **Atualizações mais seguras.** O ECLIPSE só propõe uma versão quando o ficheiro está completo na internet, vai sempre buscar a que está publicada nesse momento, desiste se ela tiver sido retirada, e volta a conferir o ficheiro mesmo antes de o instalar.
+
 ## 1.12.21
 - **The cartridge always clicks in.** When you play from the Library, the game now waits a little over a second for the cartridge or the disc to go into the console. Before, a game that opened quickly could cover the animation.
 - **Closing a game is always animated.** Closing it from the pause menu shrinks the game away and brings ECLIPSE back, now also on computers without Quickshell.
