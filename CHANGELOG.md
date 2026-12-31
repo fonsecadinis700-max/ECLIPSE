@@ -1,5 +1,22 @@
 # What's new
 
+## 1.12.15
+A version about keeping your things safe. Nothing changes in how ECLIPSE looks.
+
+- **Safer saves.** Restoring an old RetroArch save always keeps the current one first, whatever its size. If that copy can't be made, nothing is replaced and ECLIPSE says so. When a game's saves are over 200 MB, its page now tells you they aren't copied after each session.
+- **Your library is never replaced.** If the settings file is missing but there are games or accounts, ECLIPSE no longer treats the computer as new, and an account brought from another PC comes in beside them.
+- **The adults' PIN holds.** Settings are kept twice, so one damaged file no longer loses them. If both copies are damaged, whatever the PIN protects stays closed, and ECLIPSE explains how to fix it.
+- **Updates that can go back.** If a new version opens no window within 90 seconds, ECLIPSE closes it and returns to the previous one by itself.
+- Fixed: the time spent copying saves counted as play time.
+
+**Português**
+
+- **Gravações mais seguras.** Repor uma gravação antiga do RetroArch guarda sempre primeiro a atual, seja qual for o tamanho. Se essa cópia não puder ser feita, nada é substituído e o ECLIPSE avisa. Quando as gravações de um jogo passam dos 200 MB, a página dele diz que não são copiadas no fim de cada sessão.
+- **A tua biblioteca nunca é substituída.** Se faltar o ficheiro das definições mas houver jogos ou contas, o ECLIPSE já não trata o computador como novo, e uma conta trazida de outro PC entra ao lado das que existem.
+- **O PIN dos adultos aguenta-se.** As definições ficam guardadas duas vezes, por isso um ficheiro danificado já não as perde. Se as duas cópias se estragarem, o que o PIN protege fica fechado e o ECLIPSE explica como resolver.
+- **Atualizações que voltam atrás.** Se uma versão nova não abrir nenhuma janela em 90 segundos, o ECLIPSE fecha-a e volta sozinho à anterior.
+- Corrigido: o tempo a copiar as gravações contava como tempo de jogo.
+
 ## 1.12.14
 - **The library is now a shelf.** Every game stands side on, in its own shape: disc cases, cartridges and books for Steam and PC games, grouped by console. Pick one and it comes off the shelf, with the time played, the last session, your note and Play next to it.
 - **Cases open.** Disc games open like a book, with the disc turning inside, printed with the game's picture. Cartridges turn once and show their front and back.
