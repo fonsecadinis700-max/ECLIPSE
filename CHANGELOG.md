@@ -1,5 +1,22 @@
 # What's new
 
+## 1.12.16
+Same looks, much lighter to move around in.
+
+- **Moving between games on Home answers at once.** ECLIPSE opened the covers and logos from the disk at every step, which held the screen for about 40 ms, and 100 ms when the row turned. They now stay in memory, with a limit, and the games next to you are prepared in advance: about 4 ms.
+- **Going back to Home** no longer stops for a moment either.
+- **The library opens in about half the time** the first time. The shelf is drawn little by little while you rest on Home, and never while you are moving.
+- **Pages open sooner the first time.** Part of the work that was done when opening each page is now done when the app is built. The download grows by about 5 MB.
+
+**Português**
+
+O mesmo aspeto, muito mais leve a navegar.
+
+- **Passar de um jogo para outro no Início responde logo.** O ECLIPSE abria as capas e os logótipos do disco a cada passo, o que prendia o ecrã cerca de 40 ms, e 100 ms quando a fila virava. Agora ficam em memória, com um limite, e os jogos do lado são preparados antes: cerca de 4 ms.
+- **Voltar ao Início** também já não para por um instante.
+- **A biblioteca abre em cerca de metade do tempo** da primeira vez. A estante vai sendo desenhada enquanto estás parado no Início, e nunca enquanto te mexes.
+- **As páginas abrem mais cedo da primeira vez.** Parte do trabalho que era feito ao abrir cada página passou a ser feita quando a app é criada. O ficheiro cresce uns 5 MB.
+
 ## 1.12.15
 A version about keeping your things safe. Nothing changes in how ECLIPSE looks.
 
