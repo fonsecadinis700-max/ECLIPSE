@@ -10,8 +10,6 @@
 
 ### [⬇ Regular PC (Intel / AMD)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-x86_64.AppImage)  ·  [⬇ ARM64 PC](https://github.com/fonsecadinis700-max/ECLIPSE/releases/latest/download/ECLIPSE-aarch64.AppImage)
 
-[🪟 Windows 10/11 (beta)](https://github.com/fonsecadinis700-max/ECLIPSE/releases/download/windows-beta/ECLIPSE-windows-x86_64.exe)
-
 [English](#what-it-does) · [Português (Portugal)](#português-portugal) · [Português (Brasil)](#português-brasil)
 
 <img src="imagens/inicio.png" alt="ECLIPSE home screen">
@@ -24,6 +22,7 @@
 |---|---|
 | 🎮 **Everything with a controller** | Opens in full screen and is fully usable with just the controller, like a console |
 | 📚 **One single library** | Steam, Heroic (Epic, GOG, Amazon), Lutris, programs, and ROMs with RetroArch |
+| 🗄️ **A shelf of games** | Cases that open, cartridges and books, each game in its own shape, or a plain list of covers |
 | 🖼️ **Automatic covers** | Finds covers for Steam, PC and console games, and draws one for the rest |
 | 🎲 **What shall I play?** | Say how much time you have, and it suggests three of your games |
 | 📝 **Status and note** | In progress, finished or for later, with a note for when you come back |
@@ -79,10 +78,6 @@ makepkg -si
 
 **Good to have:** Steam (Steam games), RetroArch (ROMs) and Quickshell (pause menu on top of games; without it, pause opens in a simple window).
 
-### Windows (beta)
-
-Download [ECLIPSE for Windows](https://github.com/fonsecadinis700-max/ECLIPSE/releases/tag/windows-beta), put it in a folder where it can stay and open it. If "Windows protected your PC" appears, choose **More info → Run anyway**. It is the same app, but still being tested: the stable version is the Linux one.
-
 ## Update
 
 ECLIPSE tells you when there is a new version. Choose **Update now** and it restarts already updated. Only the AppImage is replaced: accounts, games, play time and settings stay in `~/.local/share/eclipse-appimage`.
@@ -131,6 +126,7 @@ Delete the AppImage and, in `~/.local/share`, the folder `eclipse-appimage`, the
 |---|---|
 | 🎮 **Tudo com o comando** | Abre em ecrã inteiro e navega-se só com o comando, como numa consola |
 | 📚 **Uma só biblioteca** | Steam, Heroic (Epic, GOG, Amazon), Lutris, programas e ROMs com RetroArch |
+| 🗄️ **Uma estante de jogos** | Caixas que abrem, cartuchos e livros, cada jogo no seu formato, ou só a lista das capas |
 | 🖼️ **Capas automáticas** | Procura a capa dos jogos da Steam, de PC e de consola, e desenha uma para os outros |
 | 🎲 **O que jogo hoje?** | Diz quanto tempo tens, e ele sugere três jogos teus |
 | 📝 **Estado e nota** | A meio, acabado ou para depois, com uma nota para quando voltares |
@@ -176,10 +172,6 @@ makepkg -si
 ```
 
 **Ajuda ter:** Steam (jogos da Steam), RetroArch (ROMs) e Quickshell (menu de pausa por cima dos jogos; sem ele, a pausa abre numa janela simples).
-
-#### Windows (beta)
-
-Transfere o [ECLIPSE para Windows](https://github.com/fonsecadinis700-max/ECLIPSE/releases/tag/windows-beta), põe-no numa pasta onde vá ficar e abre-o. Se aparecer "O Windows protegeu o seu PC", carrega em **Mais informações → Executar mesmo assim**. É a mesma app, mas ainda em testes: a versão estável é a de Linux.
 
 ### Atualizar
 

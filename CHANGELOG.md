@@ -1,5 +1,26 @@
 # What's new
 
+## 1.12.14
+- **The library is now a shelf.** Every game stands side on, in its own shape: disc cases, cartridges and books for Steam and PC games, grouped by console. Pick one and it comes off the shelf, with the time played, the last session, your note and Play next to it.
+- **Cases open.** Disc games open like a book, with the disc turning inside, printed with the game's picture. Cartridges turn once and show their front and back.
+- **New sounds.** The case or the book opening, the disc going in and the cartridge clicking into place when you press Play. They follow the sound setting and never delay the game.
+- **Steam books carry the game's cover.** When Steam has not kept it on this PC, ECLIPSE asks Steam for the current one. This follows the same setting as before, in Settings → Internet.
+- **The shelf changes with the theme:** warm wood, glass or the colour you picked.
+- **Covers are still there.** The Covers button in the library brings back the usual list, and each account remembers its choice.
+- **A new search field** in the library: it lights up in the colour of your theme and has a cross to clear it.
+- Fixed: with the keyboard, the arrows got stuck in the library's search field.
+
+**Português**
+
+- **A biblioteca agora é uma estante.** Os jogos estão todos de lado, cada um no seu formato: caixas de disco, cartuchos e livros para os jogos da Steam e de PC, arrumados por consola. Escolhes um e ele sai da prateleira, com o tempo jogado, a última sessão, a tua nota e Jogar ao lado.
+- **As caixas abrem.** Os jogos de disco abrem como um livro, com o disco a girar lá dentro com a arte do jogo. Os cartuchos dão uma volta e mostram a frente e as costas.
+- **Sons novos.** A caixa ou o livro a abrir, o disco a entrar e o cartucho a encaixar quando carregas em Jogar. Seguem a opção dos sons e nunca atrasam o jogo.
+- **Os livros da Steam levam a capa do jogo.** Quando a Steam não a tem guardada neste PC, o ECLIPSE pede-lhe a atual. Segue a mesma opção de antes, em Definições → Internet.
+- **A estante muda com o tema:** madeira quente, vidro ou a cor que escolheste.
+- **As capas continuam lá.** O botão Capas, na biblioteca, volta à lista de sempre, e cada conta lembra-se da sua escolha.
+- **Pesquisa nova** na biblioteca: acende com a cor do teu tema e tem uma cruz para limpar.
+- Corrigido: com o teclado, as setas ficavam presas na pesquisa da biblioteca.
+
 ## 1.12.13
 - **The library scrolls.** No more pages: go down to the last game, and in collections too. Only the pictures near the screen stay in memory.
 - **Add game, all new.** Three steps: say where the game is from (this PC, a console, Steam, Heroic or Lutris), pick it from the games ECLIPSE found, and see its cover before you save, or save and play. No typing, and everything works with a controller. The full form is still there under More options.
