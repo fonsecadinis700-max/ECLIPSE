@@ -1,5 +1,12 @@
 # What's new
 
+## 1.12.20
+- **See what changed.** After each update ECLIPSE opens a page with what is new, once. It stays in Settings → Help → What changed, with the previous versions too, and works without a connection.
+
+**Português**
+
+- **Vê o que mudou.** Depois de cada atualização o ECLIPSE abre uma página com as novidades, uma só vez. Fica em Definições → Ajuda → O que mudou, também com as versões anteriores, e funciona sem ligação.
+
 ## 1.12.19
 RetroArch installs from inside ECLIPSE, old games come in by themselves, and themes can move.
 
