@@ -22,7 +22,7 @@
 |---|---|
 | 🎮 **Everything with a controller** | Opens in full screen and is fully usable with just the controller, like a console |
 | 📚 **One single library** | Steam, Heroic (Epic, GOG, Amazon), Lutris, programs, and ROMs with RetroArch |
-| 🗄️ **A shelf of games** | Cases that open, cartridges and books, each game in its own shape, or a plain list of covers |
+| 🗄️ **A shelf of games** | Cases that open, cartridges, and laptops that play the trailer of your PC games, or a plain list of covers |
 | 🖼️ **Automatic covers** | Finds covers for Steam, PC and console games, and draws one for the rest |
 | 🎲 **What shall I play?** | Say how much time you have, and it suggests three of your games |
 | 📝 **Status and note** | In progress, finished or for later, with a note for when you come back |
@@ -42,12 +42,13 @@
 | 🔄 **Updates itself** | Tells you, downloads and installs without losing anything |
 
 <table>
-<tr><td><img src="imagens/escolher.png" alt="Suggestions of what to play"></td><td><img src="imagens/biblioteca.png" alt="Library"></td></tr>
-<tr><td><img src="imagens/centro.png" alt="Control centre"></td><td><img src="imagens/temas.png" alt="Themes"></td></tr>
-<tr><td><img src="imagens/trofeus.png" alt="Trophies"></td><td><img src="imagens/atualizar.png" alt="Update"></td></tr>
+<tr><td><img src="imagens/biblioteca.png" alt="Library"></td><td><img src="imagens/portatil.png" alt="A PC game opened as a laptop"></td></tr>
+<tr><td><img src="imagens/escolher.png" alt="Suggestions of what to play"></td><td><img src="imagens/centro.png" alt="Control centre"></td></tr>
+<tr><td><img src="imagens/temas.png" alt="Themes"></td><td><img src="imagens/trofeus.png" alt="Trophies"></td></tr>
 <tr><td><img src="imagens/jogo.png" alt="A game's page"></td><td><img src="imagens/colecoes.png" alt="Collections as folders"></td></tr>
 <tr><td><img src="imagens/definicoes.png" alt="Settings with tabs"></td><td><img src="imagens/comandos.png" alt="Controllers page"></td></tr>
 <tr><td><img src="imagens/ano.png" alt="Your year in games"></td><td><img src="imagens/idioma.png" alt="Language choice with flags"></td></tr>
+<tr><td><img src="imagens/atualizar.png" alt="Update"></td><td></td></tr>
 </table>
 
 <sub>The games in the pictures are made up. ECLIPSE does not include games, ROMs or BIOS files.</sub>
@@ -76,7 +77,7 @@ curl -LO https://raw.githubusercontent.com/fonsecadinis700-max/ECLIPSE/main/arch
 makepkg -si
 ```
 
-**Good to have:** Steam (Steam games), RetroArch (ROMs) and Quickshell (pause menu on top of games; without it, pause opens in a simple window).
+**Good to have:** Steam (Steam games), RetroArch (ROMs), ffmpeg (trailers) and Quickshell (pause menu on top of games; without it, pause opens in a simple window).
 
 ## Update
 
@@ -91,7 +92,7 @@ Coming from **1.8**? That one could not update itself yet: download this one onc
 No sign-up, online accounts, ads or data collection. The internet is only used to:
 
 - ask GitHub whether there is a new version;
-- get covers and descriptions from Steam, by the number of the game or by its name when it did not come from Steam, and covers from the libretro collection;
+- get covers, descriptions and trailers from Steam, by the number of the game or by its name when it did not come from Steam, and covers from the libretro collection;
 - see your achievements, if you connect a RetroAchievements account. Your key stays on your computer and is only sent there;
 - play with a friend, if you create or look for a room.
 
@@ -126,7 +127,7 @@ Delete the AppImage and, in `~/.local/share`, the folder `eclipse-appimage`, the
 |---|---|
 | 🎮 **Tudo com o comando** | Abre em ecrã inteiro e navega-se só com o comando, como numa consola |
 | 📚 **Uma só biblioteca** | Steam, Heroic (Epic, GOG, Amazon), Lutris, programas e ROMs com RetroArch |
-| 🗄️ **Uma estante de jogos** | Caixas que abrem, cartuchos e livros, cada jogo no seu formato, ou só a lista das capas |
+| 🗄️ **Uma estante de jogos** | Caixas que abrem, cartuchos, e portáteis que passam o trailer dos jogos de PC, ou só a lista das capas |
 | 🖼️ **Capas automáticas** | Procura a capa dos jogos da Steam, de PC e de consola, e desenha uma para os outros |
 | 🎲 **O que jogo hoje?** | Diz quanto tempo tens, e ele sugere três jogos teus |
 | 📝 **Estado e nota** | A meio, acabado ou para depois, com uma nota para quando voltares |
@@ -171,7 +172,7 @@ curl -LO https://raw.githubusercontent.com/fonsecadinis700-max/ECLIPSE/main/arch
 makepkg -si
 ```
 
-**Ajuda ter:** Steam (jogos da Steam), RetroArch (ROMs) e Quickshell (menu de pausa por cima dos jogos; sem ele, a pausa abre numa janela simples).
+**Ajuda ter:** Steam (jogos da Steam), RetroArch (ROMs), ffmpeg (trailers) e Quickshell (menu de pausa por cima dos jogos; sem ele, a pausa abre numa janela simples).
 
 ### Atualizar
 
@@ -186,7 +187,7 @@ Vens da **1.8**? Essa ainda não se atualizava: transfere esta uma vez. A tua co
 Não há registo, contas online, publicidade nem recolha de dados. A internet só é usada para:
 
 - perguntar ao GitHub se há uma versão nova;
-- pedir capas e descrições à Steam, pelo número do jogo ou pelo nome quando não veio da Steam, e capas à coleção do libretro;
+- pedir capas, descrições e trailers à Steam, pelo número do jogo ou pelo nome quando não veio da Steam, e capas à coleção do libretro;
 - ver as tuas conquistas, se ligares uma conta do RetroAchievements. A tua chave fica no teu computador e só é enviada para lá;
 - jogar com um amigo, se criares ou procurares uma sala.
 

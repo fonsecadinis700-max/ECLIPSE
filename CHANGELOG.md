@@ -1,5 +1,24 @@
 # What's new
 
+## 1.12.18
+Steam and PC games are now laptops.
+
+- **Laptops on the shelf.** They stand on their side like the other games, dark for Steam and silver for Lutris, Heroic and the rest, with a light in the colour of each game. Pick one and it comes off the shelf, shows the game's cover on its lid, lies down and opens, and the keyboard lights up.
+- **The trailer on the screen.** The laptop plays the trailer the game has on Steam, with sound. Games that did not come from Steam are looked up by name, and only when the name is the same. Pressing Play goes into the screen, and never delays the game.
+- **It stays light.** Each trailer is kept, so the next time it starts at once, up to 400 MB in all. Without a trailer, without a connection or without `ffmpeg`, the screen shows a picture of the game.
+- **You are in charge.** Trailers follow the Steam option in Settings → Internet and the volume of the ambient music, and are silent in streamer mode. With reduced motion they do not play.
+- Discs and cartridges stay as they were.
+
+**Português**
+
+Os jogos da Steam e de PC são agora portáteis.
+
+- **Portáteis na estante.** Ficam de lado como os outros jogos, escuros para a Steam e prateados para o Lutris, o Heroic e o resto, com uma luz da cor de cada jogo. Escolhes um e ele sai da estante, mostra a capa do jogo na tampa, deita-se e abre, e o teclado acende-se.
+- **O trailer no ecrã.** O portátil passa o trailer que o jogo tem na Steam, com som. Os jogos que não vieram da Steam são procurados pelo nome, e só quando o nome é igual. Carregar em Jogar entra pelo ecrã, e nunca atrasa o jogo.
+- **Continua leve.** Cada trailer fica guardado, para da próxima vez começar logo, até 400 MB no total. Sem trailer, sem ligação ou sem `ffmpeg`, o ecrã mostra uma imagem do jogo.
+- **Mandas tu.** Os trailers seguem a opção da Steam em Definições → Internet e o volume da música ambiente, e não têm som no modo streamer. Com menos movimento, não passam.
+- Os discos e os cartuchos ficam como estavam.
+
 ## 1.12.17
 - **A simpler themes page.** "Your colour" and its row of colours are gone: the page now has only the ready-made themes and the background. If you were already using a colour of your own, it stays until you choose a theme.
 
