@@ -1,5 +1,12 @@
 # What's new
 
+## 1.12.17
+- **A simpler themes page.** "Your colour" and its row of colours are gone: the page now has only the ready-made themes and the background. If you were already using a colour of your own, it stays until you choose a theme.
+
+**Português**
+
+- **Página de temas mais simples.** Saíram "A tua cor" e a fila de cores: a página ficou só com os temas prontos e o fundo. Se já usavas uma cor tua, ela continua até escolheres um tema.
+
 ## 1.12.16
 Same looks, much lighter to move around in.
 

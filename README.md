@@ -32,7 +32,7 @@
 | 🏆 **Trophies and statistics** | 18 trophies, hours played and a capture gallery |
 | 🕹️ **RetroAchievements** | Your achievements on the page of each console game (needs a free account there) |
 | 📅 **Your year in games** | Hours, trophies and most played games in one picture to share |
-| 🎨 **Make it yours** | 7 themes with their own sounds, your own colour, your own background, ambient music and several accounts |
+| 🎨 **Make it yours** | 7 themes with their own sounds, your own background, ambient music and several accounts |
 | 🔎 **Search from anywhere** | Press the right stick or F3 |
 | 🎬 **Last 30 seconds** | Saves a video of what just happened (with `gpu-screen-recorder`) |
 | 🔴 **Streamer mode** | Hides your name, notices and room codes while you are live |
@@ -136,7 +136,7 @@ Delete the AppImage and, in `~/.local/share`, the folder `eclipse-appimage`, the
 | 🏆 **Troféus e estatísticas** | 18 troféus, horas de jogo e galeria de capturas |
 | 🕹️ **RetroAchievements** | As tuas conquistas na página de cada jogo de consola (precisa de uma conta gratuita lá) |
 | 📅 **O teu ano em jogos** | Horas, troféus e os mais jogados numa imagem para partilhares |
-| 🎨 **Ao teu gosto** | 7 temas com sons próprios, a tua cor, o teu fundo, música ambiente e várias contas |
+| 🎨 **Ao teu gosto** | 7 temas com sons próprios, o teu fundo, música ambiente e várias contas |
 | 🔎 **Pesquisa em qualquer lado** | Carrega no analógico direito ou em F3 |
 | 🎬 **Últimos 30 segundos** | Guarda o vídeo do que acabou de acontecer (com o `gpu-screen-recorder`) |
 | 🔴 **Modo streamer** | Esconde o teu nome, os avisos e o código das salas quando estás em direto |

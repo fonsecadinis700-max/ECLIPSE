@@ -1,7 +1,7 @@
 # Maintainer: fonsecadinis700-max <268385497+fonsecadinis700-max@users.noreply.github.com>
 # The program is published only as an AppImage; it is unpacked here, and updated through the package instead of by itself.
 pkgname=eclipse-launcher-bin
-pkgver=1.12.16
+pkgver=1.12.17
 pkgrel=1
 pkgdesc="Console-style game launcher for Steam, Heroic, Lutris and RetroArch, fully usable with a controller"
 arch=('x86_64' 'aarch64')
@@ -22,8 +22,8 @@ source=("LICENSE-$pkgver.md::$url/raw/main/LICENSE.md")
 source_x86_64=("ECLIPSE-$pkgver-x86_64.AppImage::$url/releases/download/v$pkgver/ECLIPSE-x86_64.AppImage")
 source_aarch64=("ECLIPSE-$pkgver-aarch64.AppImage::$url/releases/download/v$pkgver/ECLIPSE-aarch64.AppImage")
 sha256sums=('0107d11900da0d71631406abef3cbac72df91a48748102fb6ee7e32aa71b21c9')
-sha256sums_x86_64=('b9100b394cb9c6f2b2058221198d5deecb4ccf5246b5a2195edf567f46413252')
-sha256sums_aarch64=('e20a83501ab8f020c259d98bdfa21d7e6975835a3318a33f3d217a6f46b11068')
+sha256sums_x86_64=('7bf0f5ca22dc9fecc923c903571c2bb76acbef35132d6a3fab97fda64d0609ee')
+sha256sums_aarch64=('97d0d3625901e86de0134b18fd1425f225b4481ffad99b377a43ec55d77778ad')
 
 prepare() {
   rm -rf squashfs-root
