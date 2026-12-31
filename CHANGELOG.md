@@ -1,5 +1,14 @@
 # What's new
 
+## 1.12.21
+- **The cartridge always clicks in.** When you play from the Library, the game now waits a little over a second for the cartridge or the disc to go into the console. Before, a game that opened quickly could cover the animation.
+- **Closing a game is always animated.** Closing it from the pause menu shrinks the game away and brings ECLIPSE back, now also on computers without Quickshell.
+
+**Português**
+
+- **O cartucho encaixa sempre.** Ao jogar pela Biblioteca, o jogo espera agora pouco mais de um segundo que o cartucho ou o disco entre na consola. Antes, um jogo que abrisse depressa podia tapar a animação.
+- **Fechar um jogo tem sempre animação.** Ao fechá-lo no menu de pausa, o jogo encolhe e o ECLIPSE volta, agora também nos computadores sem o Quickshell.
+
 ## 1.12.20
 - **See what changed.** After each update ECLIPSE opens a page with what is new, once. It stays in Settings → Help → What changed, with the previous versions too, and works without a connection.
 
