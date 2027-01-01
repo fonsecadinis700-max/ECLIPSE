@@ -12,8 +12,6 @@
 
 [English](#what-it-does) · [Português (Portugal)](#português-portugal) · [Português (Brasil)](#português-brasil)
 
-<img src="imagens/inicio.png" alt="ECLIPSE home screen">
-
 </div>
 
 ## What it does
