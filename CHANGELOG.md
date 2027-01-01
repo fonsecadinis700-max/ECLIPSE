@@ -1,5 +1,24 @@
 # What's new
 
+## 1.12.23
+- **Your music, on a vinyl record.** The songs on your PC play on Home in place of the background music, each with the cover of its album. On a regular PC, choose the folder in Settings → Sound and controller → Your music; nothing plays from your files until you do. On ARM64 it is your Music folder. Your files are only read, and `ffmpeg` is needed.
+- **Control centre on the Share button.** A tap on Share (Select, Create) opens sound, brightness and shortcuts. Holding it still takes a picture. The centre button no longer opens it; with a game open, it pauses as before.
+- **Jump from letter to letter.** With many games, L2 and R2 take you straight to the letter you want.
+- **Year, genre and players** on console games, and repeated versions of the same game in one card.
+- **Covers.** One missing cover no longer stops the others, misspelled names are found too, games without a cover get a drawn one, and you can change a cover with the controller.
+- **Smoother and lighter.** Moving around Home no longer reads the RetroArch settings again at every step, the shelf is prepared ahead of time, and a controller shows up as soon as you connect it.
+- **Safer.** A new account no longer gets your notes, a child doesn't see the games you hid, hours aren't lost when the disk is full, and a download that stops or arrives damaged is noticed. If RetroArch fails on start, ECLIPSE opens the game again.
+
+**Português**
+
+- **As tuas músicas, num vinil.** As músicas do teu PC tocam no Início em vez da música ambiente, cada uma com a capa do seu álbum. Num PC normal, escolhe a pasta em Definições → Som e comando → As tuas músicas; até lá, nenhum ficheiro teu toca. Em ARM64 é a pasta Música. Os ficheiros são só lidos, e é preciso o `ffmpeg`.
+- **Centro de controlo no botão Share.** Um toque no Share (Select, Create) abre o som, o brilho e os atalhos. Segurar continua a tirar uma fotografia. O botão central deixa de o abrir; com um jogo aberto, faz pausa como antes.
+- **Salta de letra em letra.** Com muitos jogos, L2 e R2 levam-te logo à letra que queres.
+- **Ano, género e jogadores** nos jogos de consola, e versões repetidas do mesmo jogo num só cartão.
+- **Capas.** Uma capa em falta já não para as outras, nomes com erros também são encontrados, quem não tem capa ganha uma desenhada, e podes mudar a capa com o comando.
+- **Mais suave e mais leve.** Andar pelo Início já não volta a ler as definições do RetroArch a cada passo, a estante é preparada com antecedência, e o comando aparece logo que o ligas.
+- **Mais seguro.** Uma conta nova já não recebe as tuas notas, a criança não vê os jogos que escondeste, as horas não se perdem com o disco cheio, e uma transferência que pare ou venha estragada é detetada. Se o RetroArch falhar ao arrancar, o ECLIPSE volta a abrir o jogo.
+
 ## 1.12.22
 - **Cartridge and disc, always in sight.** They now go into the console when you play from Home as well, not only from the shelf, and the game opens once the animation has ended.
 - **Closing a game, with nothing on top.** On desktops other than Hyprland and the like, the animation now waits for the game to leave the screen, and it also appears when you close the game from the emulator.

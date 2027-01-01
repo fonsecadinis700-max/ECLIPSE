@@ -32,7 +32,7 @@
 | 🏆 **Trophies and statistics** | 18 trophies, hours played and a capture gallery |
 | 🕹️ **RetroAchievements** | Your achievements on the page of each console game (needs a free account there) |
 | 📅 **Your year in games** | Hours, trophies and most played games in one picture to share |
-| 🎨 **Make it yours** | 7 themes with their own sounds, 10 moving scenes, your own background, ambient music and several accounts |
+| 🎨 **Make it yours** | 7 themes with their own sounds, 10 moving scenes, your own background, your own music on a vinyl record and several accounts |
 | 🔎 **Search from anywhere** | Press the right stick or F3 |
 | 🎬 **Last 30 seconds** | Saves a video of what just happened (with `gpu-screen-recorder`) |
 | 🔴 **Streamer mode** | Hides your name, notices and room codes while you are live |
@@ -93,11 +93,12 @@ No sign-up, online accounts, ads or data collection. The internet is only used t
 
 - ask GitHub whether there is a new version;
 - get covers, descriptions and trailers from Steam, by the number of the game or by its name when it did not come from Steam, and covers from the libretro collection;
+- get missing album covers for your own music from Deezer, by artist and title only. Your files never leave your computer;
 - see your achievements, if you connect a RetroAchievements account. Your key stays on your computer and is only sent there;
 - play with a friend, if you create or look for a room;
 - download RetroArch and its consoles from the RetroArch project, if you ask ECLIPSE to install them.
 
-The first two can be turned off in Settings.
+The first three can be turned off in Settings.
 
 On Linux, if the Discord app is open on the same PC, ECLIPSE tells it that you are on ECLIPSE and which game you are playing, so that it shows on your profile. This can be turned off in Settings too.
 
@@ -140,7 +141,7 @@ Delete the AppImage and, in `~/.local/share`, the folder `eclipse-appimage`, the
 | 🏆 **Troféus e estatísticas** | 18 troféus, horas de jogo e galeria de capturas |
 | 🕹️ **RetroAchievements** | As tuas conquistas na página de cada jogo de consola (precisa de uma conta gratuita lá) |
 | 📅 **O teu ano em jogos** | Horas, troféus e os mais jogados numa imagem para partilhares |
-| 🎨 **Ao teu gosto** | 7 temas com sons próprios, 10 cenários animados, o teu fundo, música ambiente e várias contas |
+| 🎨 **Ao teu gosto** | 7 temas com sons próprios, 10 cenários animados, o teu fundo, as tuas músicas num vinil e várias contas |
 | 🔎 **Pesquisa em qualquer lado** | Carrega no analógico direito ou em F3 |
 | 🎬 **Últimos 30 segundos** | Guarda o vídeo do que acabou de acontecer (com o `gpu-screen-recorder`) |
 | 🔴 **Modo streamer** | Esconde o teu nome, os avisos e o código das salas quando estás em direto |
@@ -191,11 +192,12 @@ Não há registo, contas online, publicidade nem recolha de dados. A internet s�
 
 - perguntar ao GitHub se há uma versão nova;
 - pedir capas, descrições e trailers à Steam, pelo número do jogo ou pelo nome quando não veio da Steam, e capas à coleção do libretro;
+- pedir ao Deezer as capas de álbum que faltam nas tuas músicas, só com o artista e o título. Os ficheiros nunca saem do teu computador;
 - ver as tuas conquistas, se ligares uma conta do RetroAchievements. A tua chave fica no teu computador e só é enviada para lá;
 - jogar com um amigo, se criares ou procurares uma sala;
 - descarregar o RetroArch e as consolas do projeto RetroArch, se pedires ao ECLIPSE para os instalar.
 
-As duas primeiras desligam-se nas Definições.
+As três primeiras desligam-se nas Definições.
 
 No Linux, se a app do Discord estiver aberta no mesmo PC, o ECLIPSE diz-lhe que estás no ECLIPSE e que jogo tens aberto, para aparecer no teu perfil. Também se desliga nas Definições.
 
